@@ -1,0 +1,50 @@
+# Configuration du projet d'estimation immobilière — Seine-et-Marne (77)
+zone:
+  departement: "77"
+  nom: "Seine-et-Marne"
+
+paths:
+  raw_dir: data/raw            # lots DVF déjà intégrés (dvf_77_<annee>.csv.gz)
+  incoming_dir: data/incoming  # dépôt des NOUVEAUX lots -> déclenche le pipeline
+  processed_file: data/processed/transactions.csv.gz
+  models_dir: models
+  reports_dir: reports
+
+filters:
+  types: ["Maison", "Appartement"]
+  prix_min: 15000
+  prix_max: 3000000
+  surface_min: 9
+  surface_max:
+    Maison: 600
+    Appartement: 250
+  prix_m2_min: 500
+  prix_m2_max: 12000
+
+split:
+  # découpage chronologique : on prédit le futur à partir du passé
+  test_fraction: 0.2
+
+training:
+  random_state: 42
+  # le nouveau modèle est promu s'il ne dégrade pas la MAE de plus de 5 %
+  # par rapport au modèle en production, mesurée sur le MÊME jeu de test
+  tolerance_degradation: 0.05
+
+quality:
+  required_columns:
+    - id_mutation
+    - date_mutation
+    - nature_mutation
+    - valeur_fonciere
+    - code_commune
+    - nom_commune
+    - id_parcelle
+    - type_local
+    - surface_reelle_bati
+    - nombre_pieces_principales
+    - surface_terrain
+    - longitude
+    - latitude
+  min_rows: 1000
+  max_missing_coords: 0.10

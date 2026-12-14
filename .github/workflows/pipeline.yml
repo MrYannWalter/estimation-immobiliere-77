@@ -1,0 +1,125 @@
+# Pipeline MLOps : nouvelles données -> qualité -> prétraitement -> réentraînement
+#                  -> évaluation -> artefact versionné -> redéploiement
+#
+# Déclencheurs :
+#  - push d'un fichier dans data/incoming/  (dépôt d'un nouveau lot DVF)
+#  - lancement manuel (onglet Actions > "Run workflow"), avec option "force"
+name: pipeline-ml
+
+on:
+  push:
+    branches: [main]
+    paths: ["data/incoming/**"]
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Ré-entraîner même sans nouveau lot"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write   # commit du modèle + tag + release
+  packages: write   # publication de l'image Docker sur ghcr.io
+
+concurrency:
+  group: pipeline-ml
+  cancel-in-progress: false
+
+jobs:
+  train:
+    runs-on: ubuntu-latest
+    outputs:
+      promoted: ${{ steps.run.outputs.promoted }}
+      version: ${{ steps.run.outputs.version }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: Installer les dépendances
+        run: pip install -r requirements-dev.txt
+
+      - name: Tests unitaires
+        run: pytest -q
+
+      - name: Exécuter le pipeline (qualité -> prétraitement -> entraînement -> évaluation)
+        id: run
+        run: python -m src.pipeline ${{ inputs.force && '--force' || '' }}
+
+      - name: Rapport d'exploration (EDA) sur toutes les données intégrées
+        run: python scripts/eda.py
+
+      - name: Tester l'application avec le nouveau modèle
+        run: pytest -q tests/test_pipeline.py::test_api
+
+      - name: Résumé de l'exécution
+        run: |
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          r = json.load(open("reports/latest_run.json", encoding="utf-8"))
+          print(f"## Pipeline ML — version {r.get('version')} — promu : {r.get('promu')}")
+          print(f"Nouveaux lots : {[l['fichier'] for l in r.get('nouveaux_lots', [])]}")
+          print("| Type | Modèle | MAE test | R² test | MAE modèle en prod |")
+          print("|---|---|---|---|---|")
+          for t, v in r.get("resultats", {}).items():
+              old = v.get("test_modele_production", {}).get("MAE", "—")
+              print(f"| {t} | {v['modele_retenu']} | {v['test']['MAE']:.0f} € | {v['test']['R2']} | {old} |")
+          PY
+
+      - name: Versionner données, modèle et rapports
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/raw data/incoming models reports
+          if git diff --cached --quiet; then echo "Rien à committer"; exit 0; fi
+          git commit -m "pipeline: modèle v${{ steps.run.outputs.version }} (promu=${{ steps.run.outputs.promoted }})"
+          git push
+
+      - name: Tag + release de l'artefact
+        if: steps.run.outputs.promoted == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          V=model-v${{ steps.run.outputs.version }}
+          git tag "$V" && git push origin "$V"
+          gh release create "$V" models/*.joblib models/metadata.json reports/latest_run.json \
+            --title "Modèle v${{ steps.run.outputs.version }}" \
+            --notes "Modèle promu automatiquement par le pipeline. Voir reports/latest_run.json."
+
+  deploy:
+    needs: train
+    if: needs.train.outputs.promoted == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: model-v${{ needs.train.outputs.version }}
+
+      - name: Construire l'image de l'application
+        run: |
+          IMG=ghcr.io/${GITHUB_REPOSITORY,,}
+          echo "IMG=$IMG" >> "$GITHUB_ENV"
+          docker build -t $IMG:v${{ needs.train.outputs.version }} -t $IMG:latest .
+
+      - name: Smoke test du conteneur
+        run: |
+          docker run -d -p 8000:8000 --name app $IMG:latest
+          for i in $(seq 1 30); do curl -fs localhost:8000/health && break; sleep 2; done
+          curl -fs localhost:8000/health | grep '"version_modele":${{ needs.train.outputs.version }}'
+          curl -fs -X POST localhost:8000/api/predict -H 'Content-Type: application/json' \
+            -d '{"type_local":"Maison","code_commune":"77288","surface_reelle_bati":100,"surface_terrain":400}'
+
+      - name: Publier l'image (redéploiement)
+        run: |
+          echo "${{ github.token }}" | docker login ghcr.io -u "${{ github.actor }}" --password-stdin
+          docker push $IMG:v${{ needs.train.outputs.version }}
+          docker push $IMG:latest
+
+      - name: Redéployer l'hébergement cloud (optionnel, ex. Render)
+        env:
+          HOOK: ${{ secrets.RENDER_DEPLOY_HOOK_URL }}
+        if: env.HOOK != ''
+        run: curl -fsS -X POST "$HOOK"

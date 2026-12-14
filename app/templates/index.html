@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estimation immobilière — Seine-et-Marne</title>
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --ink:#1d2433; --muted:#5b6475; --accent:#2457d6; --line:#dfe3ea; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--ink); }
+  main { max-width: 760px; margin: 40px auto; padding: 0 20px; }
+  h1 { font-size: 1.6rem; margin-bottom: 4px; }
+  .sub { color: var(--muted); margin-top: 0; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 24px; margin-top: 20px; }
+  form { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  label { display: flex; flex-direction: column; font-size: .9rem; color: var(--muted); gap: 6px; }
+  input, select { font: inherit; padding: 10px; border: 1px solid var(--line); border-radius: 8px; color: var(--ink); }
+  .full { grid-column: 1 / -1; }
+  button { grid-column: 1 / -1; padding: 12px; font: inherit; font-weight: 600; color: #fff; background: var(--accent); border: 0; border-radius: 8px; cursor: pointer; }
+  .prix { font-size: 2.2rem; font-weight: 700; margin: 4px 0; }
+  .err { color: #b42318; }
+  footer { color: var(--muted); font-size: .8rem; margin-top: 20px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Estimation du prix d'un bien en Seine-et-Marne</h1>
+  <p class="sub">Modèle entraîné sur les ventes réelles DVF ({{ meta.periode[0] }} → {{ meta.periode[1] }}, {{ "{:,}".format(meta.ventes).replace(",", " ") }} ventes).</p>
+
+  <div class="card">
+    <form method="post">
+      <label>Type de bien
+        <select name="type_local">
+          {% for t in ["Maison", "Appartement"] %}
+          <option {% if saisie.get("type_local") == t %}selected{% endif %}>{{ t }}</option>
+          {% endfor %}
+        </select>
+      </label>
+      <label>Commune
+        <select name="code_commune">
+          {% for c in communes %}
+          <option value="{{ c.code_commune }}" {% if saisie.get("code_commune") == c.code_commune %}selected{% endif %}>{{ c.nom_commune }} ({{ c.code_postal }})</option>
+          {% endfor %}
+        </select>
+      </label>
+      <label>Surface habitable (m²)
+        <input type="number" name="surface_reelle_bati" min="9" max="600" required value="{{ saisie.get('surface_reelle_bati', '') }}">
+      </label>
+      <label>Nombre de pièces
+        <input type="number" name="nombre_pieces_principales" min="1" max="20" value="{{ saisie.get('nombre_pieces_principales', '') }}">
+      </label>
+      <label>Terrain (m², maisons)
+        <input type="number" name="surface_terrain" min="0" value="{{ saisie.get('surface_terrain', '') }}">
+      </label>
+      <label>Dépendances (garage, cave…)
+        <input type="number" name="n_dependances" min="0" max="10" value="{{ saisie.get('n_dependances', '0') }}">
+      </label>
+      <button type="submit">Estimer</button>
+    </form>
+  </div>
+
+  {% if erreur %}<div class="card err">{{ erreur }}</div>{% endif %}
+
+  {% if resultat %}
+  <div class="card">
+    <div>{{ resultat.type_local }} à {{ resultat.commune }}</div>
+    <div class="prix">{{ "{:,.0f}".format(resultat.prix_estime).replace(",", " ") }} €</div>
+    <div>Fourchette probable : {{ "{:,.0f}".format(resultat.fourchette[0]).replace(",", " ") }} € – {{ "{:,.0f}".format(resultat.fourchette[1]).replace(",", " ") }} €
+      · soit {{ "{:,.0f}".format(resultat.prix_m2).replace(",", " ") }} €/m²</div>
+  </div>
+  {% endif %}
+
+  <footer>Modèle version {{ meta.version }} · entraîné le {{ meta.entraine_le[:10] }} · Données : DVF (DGFiP, data.gouv.fr). Estimation indicative, ne remplace pas l'avis d'un professionnel.</footer>
+</main>
+</body>
+</html>
