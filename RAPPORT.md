@@ -51,7 +51,7 @@ Variables exploitées : `valeur_fonciere` (cible), `type_local`, `surface_reelle
 
 ## 4. Exploration des données (EDA)
 
-Les chiffres portent sur les 40 814 ventes retenues (2022–2024). Les figures sont dans `reports/figures/`.
+Les chiffres portent sur les 40 814 ventes retenues (2022–2024). Les figures sont dans `reports/figures/`. La CI les régénère à chaque exécution, donc la version du dépôt couvre aussi 2025.
 
 | | Maisons | Appartements |
 |---|---|---|
@@ -197,24 +197,32 @@ flowchart TD
 ### 8.3 Une évaluation équitable
 Comparer le nouveau modèle à l'ancien sur des ventes **que l'ancien a déjà vues** favoriserait l'ancien. Le pipeline prend donc le test **dans les ventes postérieures à la période connue du modèle en production**. La première moitié de ces nouvelles ventes enrichit l'entraînement du candidat, et la seconde moitié sert de test aux deux modèles. Le candidat n'est promu que s'il ne dégrade pas la MAE de plus de 5 % (`config.yaml`).
 
-### 8.4 Preuve d'exécution avec le lot réel 2025
-Lot déposé : `dvf_77_2025.csv.gz` (64 371 lignes DVF, du 02/01/2025 au 31/12/2025).
+### 8.4 Preuve d'exécution dans GitHub Actions
+
+Dépôt : https://github.com/MrYannWalter/estimation-immobiliere-77 (privé)
+
+| Exécution | Déclencheur (commit) | Résultat |
+|---|---|---|
+| [Run #1 — phase A](https://github.com/MrYannWalter/estimation-immobiliere-77/actions/runs/49324468571) | `c90c63d` : ajout des références DVF 2022, 2023, 2024 dans `data/incoming/` | Téléchargement + qualité + entraînement ✅, modèle **v1** promu, commit `3526531`, tag `model-v1`, release ✅. Image Docker construite et smoke test ✅, mais publication sur ghcr.io **refusée** (« denied ») |
+| [Run #2 — phase B](https://github.com/MrYannWalter/estimation-immobiliere-77/actions/runs/49325362051) | `3df5a51` : ajout de la référence DVF **2025** (+ correctif de publication) | Tout le pipeline ✅ en 1 min 39 + 56 s, modèle **v2** promu, commit `d6e4f7f`, tag `model-v2`, release, image `ghcr.io/mryannwalter/estimation-immobiliere-77:v2` publiée ✅ |
+
+**Incident du run #1 et correction :** l'envoi de la première image vers ghcr.io a été refusé. Le correctif ajoute à l'image le label `org.opencontainers.image.source`, qui la rattache au dépôt. Il prévoit aussi une solution de repli : si la publication échoue, l'image est jointe à la release GitHub. Le run #2 a publié l'image sans recourir au repli. C'est la valeur d'une CI : l'incident est tracé, corrigé et vérifié à l'exécution suivante.
+
+**Détail de la phase B (lot réel 2025)** — `dvf_77_2025.csv.gz` : 64 371 lignes DVF, du 02/01/2025 au 31/12/2025.
 
 | Étape | Résultat |
 |---|---|
 | Contrôle qualité | ✅ 0 % hors zone, 1,4 % de coordonnées manquantes, valeur médiane 253 000 € |
 | Prétraitement | 4 années, entraînement : 26 303 maisons et 21 285 appartements |
 | Test (ventes 2025 jamais vues) | Maisons à partir du 17/07/2025 (3 833 ventes), appartements à partir du 04/07/2025 (2 973 ventes) |
-| Durée totale | ≈ 52 s |
+| Durée du pipeline Python | 39,7 s |
 
 | Type | Modèle v1 (production) | Candidat v2 | Décision |
 |---|---|---|---|
 | Maison | Random Forest — MAE 53 426 €, R² 0,614 | **Gradient Boosting** — MAE **51 736 €**, R² 0,624 | ✅ promu (−3,2 %) |
 | Appartement | Random Forest — MAE 24 405 €, R² 0,747 | **Random Forest** — MAE **24 025 €**, R² 0,753 | ✅ promu (−1,6 %) |
 
-→ **Modèle v2 promu**, tagué `model-v2`, publié comme Release GitHub, puis image Docker `:v2` reconstruite, testée et publiée.
-
-Ces chiffres viennent d'une exécution locale de la chaîne, identique à celle de la CI. Le lien vers l'exécution GitHub Actions et ses captures sont à ajouter dans le dépôt une fois la phase B lancée par un push.
+Les résultats obtenus dans GitHub Actions sont **identiques au centime près** à ceux de l'exécution locale. Les versions de bibliothèques sont figées et la graine aléatoire est fixée, ce qui rend le pipeline **reproductible**.
 
 Constat intéressant : **le réentraînement a changé l'algorithme retenu pour les maisons** (Random Forest → Gradient Boosting). Le pipeline compare réellement les candidats à chaque fois, il ne se contente pas de réentraîner le même modèle.
 
