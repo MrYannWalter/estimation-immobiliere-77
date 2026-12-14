@@ -1,0 +1,4034 @@
+[
+ {
+  "code_commune": "77001",
+  "nom_commune": "Achères-la-Forêt",
+  "code_postal": "77760",
+  "latitude": 48.355526,
+  "longitude": 2.564932,
+  "ventes": 35
+ },
+ {
+  "code_commune": "77002",
+  "nom_commune": "Amillis",
+  "code_postal": "77120",
+  "latitude": 48.7402025,
+  "longitude": 3.12938,
+  "ventes": 30
+ },
+ {
+  "code_commune": "77003",
+  "nom_commune": "Amponville",
+  "code_postal": "77760",
+  "latitude": 48.279007,
+  "longitude": 2.528987,
+  "ventes": 8
+ },
+ {
+  "code_commune": "77004",
+  "nom_commune": "Andrezel",
+  "code_postal": "77390",
+  "latitude": 48.612536,
+  "longitude": 2.812594,
+  "ventes": 8
+ },
+ {
+  "code_commune": "77005",
+  "nom_commune": "Annet-sur-Marne",
+  "code_postal": "77410",
+  "latitude": 48.925965500000004,
+  "longitude": 2.7193185,
+  "ventes": 72
+ },
+ {
+  "code_commune": "77006",
+  "nom_commune": "Arbonne-la-Forêt",
+  "code_postal": "77630",
+  "latitude": 48.414030499999996,
+  "longitude": 2.5644605,
+  "ventes": 26
+ },
+ {
+  "code_commune": "77007",
+  "nom_commune": "Argentières",
+  "code_postal": "77390",
+  "latitude": 48.653376,
+  "longitude": 2.868046,
+  "ventes": 9
+ },
+ {
+  "code_commune": "77008",
+  "nom_commune": "Armentières-en-Brie",
+  "code_postal": "77440",
+  "latitude": 48.977854,
+  "longitude": 3.0196379999999996,
+  "ventes": 8
+ },
+ {
+  "code_commune": "77009",
+  "nom_commune": "Arville",
+  "code_postal": "77890",
+  "latitude": 48.18781,
+  "longitude": 2.547497,
+  "ventes": 3
+ },
+ {
+  "code_commune": "77010",
+  "nom_commune": "Aubepierre-Ozouer-le-Repos",
+  "code_postal": "77720",
+  "latitude": 48.6285415,
+  "longitude": 2.9111015,
+  "ventes": 22
+ },
+ {
+  "code_commune": "77011",
+  "nom_commune": "Aufferville",
+  "code_postal": "77570",
+  "latitude": 48.214856,
+  "longitude": 2.6073185,
+  "ventes": 16
+ },
+ {
+  "code_commune": "77012",
+  "nom_commune": "Augers-en-Brie",
+  "code_postal": "77560",
+  "latitude": 48.673927500000005,
+  "longitude": 3.3549214999999997,
+  "ventes": 10
+ },
+ {
+  "code_commune": "77013",
+  "nom_commune": "Aulnoy",
+  "code_postal": "77120",
+  "latitude": 48.8486635,
+  "longitude": 3.079073,
+  "ventes": 6
+ },
+ {
+  "code_commune": "77014",
+  "nom_commune": "Avon",
+  "code_postal": "77210",
+  "latitude": 48.41354,
+  "longitude": 2.725305,
+  "ventes": 773
+ },
+ {
+  "code_commune": "77015",
+  "nom_commune": "Baby",
+  "code_postal": "77480",
+  "latitude": 48.3982975,
+  "longitude": 3.341872,
+  "ventes": 4
+ },
+ {
+  "code_commune": "77016",
+  "nom_commune": "Bagneaux-sur-Loing",
+  "code_postal": "77167",
+  "latitude": 48.231622,
+  "longitude": 2.703779,
+  "ventes": 27
+ },
+ {
+  "code_commune": "77018",
+  "nom_commune": "Bailly-Romainvilliers",
+  "code_postal": "77700",
+  "latitude": 48.849661,
+  "longitude": 2.818819,
+  "ventes": 226
+ },
+ {
+  "code_commune": "77019",
+  "nom_commune": "Balloy",
+  "code_postal": "77118",
+  "latitude": 48.3982875,
+  "longitude": 3.1465495,
+  "ventes": 18
+ },
+ {
+  "code_commune": "77020",
+  "nom_commune": "Bannost-Villegagnon",
+  "code_postal": "77970",
+  "latitude": 48.67715,
+  "longitude": 3.194159,
+  "ventes": 7
+ },
+ {
+  "code_commune": "77021",
+  "nom_commune": "Barbey",
+  "code_postal": "77130",
+  "latitude": 48.365923,
+  "longitude": 3.054451,
+  "ventes": 3
+ },
+ {
+  "code_commune": "77022",
+  "nom_commune": "Barbizon",
+  "code_postal": "77630",
+  "latitude": 48.447253,
+  "longitude": 2.605981,
+  "ventes": 47
+ },
+ {
+  "code_commune": "77023",
+  "nom_commune": "Barcy",
+  "code_postal": "77910",
+  "latitude": 49.017478,
+  "longitude": 2.88101,
+  "ventes": 19
+ },
+ {
+  "code_commune": "77024",
+  "nom_commune": "Bassevelle",
+  "code_postal": "77750",
+  "latitude": 48.917418,
+  "longitude": 3.267367,
+  "ventes": 3
+ },
+ {
+  "code_commune": "77025",
+  "nom_commune": "Bazoches-lès-Bray",
+  "code_postal": "77118",
+  "latitude": 48.399313,
+  "longitude": 3.1877765,
+  "ventes": 24
+ },
+ {
+  "code_commune": "77026",
+  "nom_commune": "Beauchery-Saint-Martin",
+  "code_postal": "77560",
+  "latitude": 48.615161,
+  "longitude": 3.405017,
+  "ventes": 13
+ },
+ {
+  "code_commune": "77027",
+  "nom_commune": "Beaumont-du-Gâtinais",
+  "code_postal": "77890",
+  "latitude": 48.138117,
+  "longitude": 2.476913,
+  "ventes": 37
+ },
+ {
+  "code_commune": "77433",
+  "nom_commune": "Beautheil-Saints",
+  "code_postal": "77120",
+  "latitude": 48.758233000000004,
+  "longitude": 3.0523355,
+  "ventes": 44
+ },
+ {
+  "code_commune": "77029",
+  "nom_commune": "Beauvoir",
+  "code_postal": "77390",
+  "latitude": 48.644127499999996,
+  "longitude": 2.863258,
+  "ventes": 6
+ },
+ {
+  "code_commune": "77030",
+  "nom_commune": "Bellot",
+  "code_postal": "77510",
+  "latitude": 48.855653,
+  "longitude": 3.317302,
+  "ventes": 23
+ },
+ {
+  "code_commune": "77031",
+  "nom_commune": "Bernay-Vilbert",
+  "code_postal": "77540",
+  "latitude": 48.6799775,
+  "longitude": 2.924711,
+  "ventes": 20
+ },
+ {
+  "code_commune": "77032",
+  "nom_commune": "Beton-Bazoches",
+  "code_postal": "77320",
+  "latitude": 48.701274,
+  "longitude": 3.244509,
+  "ventes": 23
+ },
+ {
+  "code_commune": "77033",
+  "nom_commune": "Bezalles",
+  "code_postal": "77970",
+  "latitude": 48.659837,
+  "longitude": 3.245573,
+  "ventes": 1
+ },
+ {
+  "code_commune": "77034",
+  "nom_commune": "Blandy",
+  "code_postal": "77115",
+  "latitude": 48.565937,
+  "longitude": 2.7805904999999997,
+  "ventes": 22
+ },
+ {
+  "code_commune": "77035",
+  "nom_commune": "Blennes",
+  "code_postal": "77940",
+  "latitude": 48.254303500000006,
+  "longitude": 3.0101995,
+  "ventes": 22
+ },
+ {
+  "code_commune": "77037",
+  "nom_commune": "Bois-le-Roi",
+  "code_postal": "77590",
+  "latitude": 48.472901,
+  "longitude": 2.697176,
+  "ventes": 163
+ },
+ {
+  "code_commune": "77036",
+  "nom_commune": "Boisdon",
+  "code_postal": "77970",
+  "latitude": 48.684925,
+  "longitude": 3.222326,
+  "ventes": 1
+ },
+ {
+  "code_commune": "77038",
+  "nom_commune": "Boissettes",
+  "code_postal": "77350",
+  "latitude": 48.521622,
+  "longitude": 2.607746,
+  "ventes": 7
+ },
+ {
+  "code_commune": "77039",
+  "nom_commune": "Boissise-la-Bertrand",
+  "code_postal": "77350",
+  "latitude": 48.527133000000006,
+  "longitude": 2.591616,
+  "ventes": 26
+ },
+ {
+  "code_commune": "77040",
+  "nom_commune": "Boissise-le-Roi",
+  "code_postal": "77310",
+  "latitude": 48.52207,
+  "longitude": 2.5679160000000003,
+  "ventes": 70
+ },
+ {
+  "code_commune": "77041",
+  "nom_commune": "Boissy-aux-Cailles",
+  "code_postal": "77760",
+  "latitude": 48.308359,
+  "longitude": 2.501303,
+  "ventes": 5
+ },
+ {
+  "code_commune": "77042",
+  "nom_commune": "Boissy-le-Châtel",
+  "code_postal": "77169",
+  "latitude": 48.821199500000006,
+  "longitude": 3.135532,
+  "ventes": 64
+ },
+ {
+  "code_commune": "77043",
+  "nom_commune": "Boitron",
+  "code_postal": "77750",
+  "latitude": 48.895306500000004,
+  "longitude": 3.2608085,
+  "ventes": 8
+ },
+ {
+  "code_commune": "77044",
+  "nom_commune": "Bombon",
+  "code_postal": "77720",
+  "latitude": 48.571497,
+  "longitude": 2.857565,
+  "ventes": 36
+ },
+ {
+  "code_commune": "77045",
+  "nom_commune": "Bougligny",
+  "code_postal": "77570",
+  "latitude": 48.197566,
+  "longitude": 2.66991,
+  "ventes": 21
+ },
+ {
+  "code_commune": "77046",
+  "nom_commune": "Boulancourt",
+  "code_postal": "77760",
+  "latitude": 48.2586465,
+  "longitude": 2.431155,
+  "ventes": 8
+ },
+ {
+  "code_commune": "77047",
+  "nom_commune": "Bouleurs",
+  "code_postal": "77580",
+  "latitude": 48.879575,
+  "longitude": 2.9086429999999996,
+  "ventes": 36
+ },
+ {
+  "code_commune": "77048",
+  "nom_commune": "Bourron-Marlotte",
+  "code_postal": "77780",
+  "latitude": 48.341413,
+  "longitude": 2.7071695,
+  "ventes": 76
+ },
+ {
+  "code_commune": "77049",
+  "nom_commune": "Boutigny",
+  "code_postal": "77470",
+  "latitude": 48.913849,
+  "longitude": 2.9419925,
+  "ventes": 20
+ },
+ {
+  "code_commune": "77050",
+  "nom_commune": "Bransles",
+  "code_postal": "77620",
+  "latitude": 48.151103,
+  "longitude": 2.8303345,
+  "ventes": 14
+ },
+ {
+  "code_commune": "77051",
+  "nom_commune": "Bray-sur-Seine",
+  "code_postal": "77480",
+  "latitude": 48.414024,
+  "longitude": 3.238394,
+  "ventes": 53
+ },
+ {
+  "code_commune": "77053",
+  "nom_commune": "Brie-Comte-Robert",
+  "code_postal": "77170",
+  "latitude": 48.690575,
+  "longitude": 2.610203,
+  "ventes": 739
+ },
+ {
+  "code_commune": "77055",
+  "nom_commune": "Brou-sur-Chantereine",
+  "code_postal": "77177",
+  "latitude": 48.884717,
+  "longitude": 2.626152,
+  "ventes": 158
+ },
+ {
+  "code_commune": "77052",
+  "nom_commune": "Bréau",
+  "code_postal": "77720",
+  "latitude": 48.56215,
+  "longitude": 2.8786120000000004,
+  "ventes": 12
+ },
+ {
+  "code_commune": "77056",
+  "nom_commune": "Burcy",
+  "code_postal": "77760",
+  "latitude": 48.2371235,
+  "longitude": 2.5225855,
+  "ventes": 10
+ },
+ {
+  "code_commune": "77057",
+  "nom_commune": "Bussières",
+  "code_postal": "77750",
+  "latitude": 48.9261235,
+  "longitude": 3.2387575,
+  "ventes": 8
+ },
+ {
+  "code_commune": "77058",
+  "nom_commune": "Bussy-Saint-Georges",
+  "code_postal": "77600",
+  "latitude": 48.838553,
+  "longitude": 2.712257,
+  "ventes": 983
+ },
+ {
+  "code_commune": "77059",
+  "nom_commune": "Bussy-Saint-Martin",
+  "code_postal": "77600",
+  "latitude": 48.845595,
+  "longitude": 2.675514,
+  "ventes": 11
+ },
+ {
+  "code_commune": "77060",
+  "nom_commune": "Buthiers",
+  "code_postal": "77760",
+  "latitude": 48.282743499999995,
+  "longitude": 2.427707,
+  "ventes": 14
+ },
+ {
+  "code_commune": "77061",
+  "nom_commune": "Cannes-Écluse",
+  "code_postal": "77130",
+  "latitude": 48.364554,
+  "longitude": 2.984592,
+  "ventes": 85
+ },
+ {
+  "code_commune": "77062",
+  "nom_commune": "Carnetin",
+  "code_postal": "77400",
+  "latitude": 48.901444,
+  "longitude": 2.706159,
+  "ventes": 10
+ },
+ {
+  "code_commune": "77066",
+  "nom_commune": "Cerneux",
+  "code_postal": "77320",
+  "latitude": 48.698254,
+  "longitude": 3.350633,
+  "ventes": 6
+ },
+ {
+  "code_commune": "77067",
+  "nom_commune": "Cesson",
+  "code_postal": "77240",
+  "latitude": 48.564461,
+  "longitude": 2.598922,
+  "ventes": 312
+ },
+ {
+  "code_commune": "77068",
+  "nom_commune": "Cessoy-en-Montois",
+  "code_postal": "77520",
+  "latitude": 48.504202500000005,
+  "longitude": 3.1467315,
+  "ventes": 10
+ },
+ {
+  "code_commune": "77069",
+  "nom_commune": "Chailly-en-Bière",
+  "code_postal": "77930",
+  "latitude": 48.466545,
+  "longitude": 2.606498,
+  "ventes": 57
+ },
+ {
+  "code_commune": "77070",
+  "nom_commune": "Chailly-en-Brie",
+  "code_postal": "77120",
+  "latitude": 48.800658,
+  "longitude": 3.123907,
+  "ventes": 25
+ },
+ {
+  "code_commune": "77071",
+  "nom_commune": "Chaintreaux",
+  "code_postal": "77460",
+  "latitude": 48.199847,
+  "longitude": 2.821362,
+  "ventes": 25
+ },
+ {
+  "code_commune": "77072",
+  "nom_commune": "Chalautre-la-Grande",
+  "code_postal": "77171",
+  "latitude": 48.542979,
+  "longitude": 3.456772,
+  "ventes": 19
+ },
+ {
+  "code_commune": "77073",
+  "nom_commune": "Chalautre-la-Petite",
+  "code_postal": "77160",
+  "latitude": 48.528864999999996,
+  "longitude": 3.3142745,
+  "ventes": 16
+ },
+ {
+  "code_commune": "77075",
+  "nom_commune": "Chalifert",
+  "code_postal": "77144",
+  "latitude": 48.888161,
+  "longitude": 2.771669,
+  "ventes": 44
+ },
+ {
+  "code_commune": "77076",
+  "nom_commune": "Chalmaison",
+  "code_postal": "77650",
+  "latitude": 48.478391,
+  "longitude": 3.24968,
+  "ventes": 12
+ },
+ {
+  "code_commune": "77077",
+  "nom_commune": "Chambry",
+  "code_postal": "77910",
+  "latitude": 48.997256,
+  "longitude": 2.89349,
+  "ventes": 41
+ },
+ {
+  "code_commune": "77078",
+  "nom_commune": "Chamigny",
+  "code_postal": "77260",
+  "latitude": 48.97324,
+  "longitude": 3.150555,
+  "ventes": 31
+ },
+ {
+  "code_commune": "77079",
+  "nom_commune": "Champagne-sur-Seine",
+  "code_postal": "77430",
+  "latitude": 48.398286,
+  "longitude": 2.799445,
+  "ventes": 177
+ },
+ {
+  "code_commune": "77080",
+  "nom_commune": "Champcenest",
+  "code_postal": "77560",
+  "latitude": 48.669208,
+  "longitude": 3.281374,
+  "ventes": 11
+ },
+ {
+  "code_commune": "77081",
+  "nom_commune": "Champdeuil",
+  "code_postal": "77390",
+  "latitude": 48.620131,
+  "longitude": 2.7310809999999996,
+  "ventes": 26
+ },
+ {
+  "code_commune": "77082",
+  "nom_commune": "Champeaux",
+  "code_postal": "77720",
+  "latitude": 48.585012500000005,
+  "longitude": 2.807193,
+  "ventes": 30
+ },
+ {
+  "code_commune": "77083",
+  "nom_commune": "Champs-sur-Marne",
+  "code_postal": "77420",
+  "latitude": 48.849831,
+  "longitude": 2.590083,
+  "ventes": 585
+ },
+ {
+  "code_commune": "77084",
+  "nom_commune": "Changis-sur-Marne",
+  "code_postal": "77660",
+  "latitude": 48.958328,
+  "longitude": 3.015794,
+  "ventes": 43
+ },
+ {
+  "code_commune": "77085",
+  "nom_commune": "Chanteloup-en-Brie",
+  "code_postal": "77600",
+  "latitude": 48.856405,
+  "longitude": 2.746275,
+  "ventes": 177
+ },
+ {
+  "code_commune": "77094",
+  "nom_commune": "Charmentray",
+  "code_postal": "77410",
+  "latitude": 48.944366,
+  "longitude": 2.776796,
+  "ventes": 10
+ },
+ {
+  "code_commune": "77095",
+  "nom_commune": "Charny",
+  "code_postal": "77410",
+  "latitude": 48.9707145,
+  "longitude": 2.7610029999999997,
+  "ventes": 58
+ },
+ {
+  "code_commune": "77096",
+  "nom_commune": "Chartrettes",
+  "code_postal": "77590",
+  "latitude": 48.488157,
+  "longitude": 2.6997675,
+  "ventes": 84
+ },
+ {
+  "code_commune": "77335",
+  "nom_commune": "Chauconin-Neufmontiers",
+  "code_postal": "77124",
+  "latitude": 48.974163,
+  "longitude": 2.839337,
+  "ventes": 81
+ },
+ {
+  "code_commune": "77106",
+  "nom_commune": "Chauffry",
+  "code_postal": "77169",
+  "latitude": 48.818955,
+  "longitude": 3.181997,
+  "ventes": 15
+ },
+ {
+  "code_commune": "77107",
+  "nom_commune": "Chaumes-en-Brie",
+  "code_postal": "77390",
+  "latitude": 48.665867,
+  "longitude": 2.842823,
+  "ventes": 109
+ },
+ {
+  "code_commune": "77108",
+  "nom_commune": "Chelles",
+  "code_postal": "77500",
+  "latitude": 48.878979,
+  "longitude": 2.588355,
+  "ventes": 1597
+ },
+ {
+  "code_commune": "77109",
+  "nom_commune": "Chenoise-Cucharmoy",
+  "code_postal": "77160",
+  "latitude": 48.61576,
+  "longitude": 3.191724,
+  "ventes": 47
+ },
+ {
+  "code_commune": "77110",
+  "nom_commune": "Chenou",
+  "code_postal": "77570",
+  "latitude": 48.1675925,
+  "longitude": 2.6544835,
+  "ventes": 2
+ },
+ {
+  "code_commune": "77111",
+  "nom_commune": "Chessy",
+  "code_postal": "77700",
+  "latitude": 48.860018,
+  "longitude": 2.770124,
+  "ventes": 268
+ },
+ {
+  "code_commune": "77112",
+  "nom_commune": "Chevrainvilliers",
+  "code_postal": "77760",
+  "latitude": 48.244886,
+  "longitude": 2.612674,
+  "ventes": 5
+ },
+ {
+  "code_commune": "77113",
+  "nom_commune": "Chevru",
+  "code_postal": "77320",
+  "latitude": 48.735929999999996,
+  "longitude": 3.1980775,
+  "ventes": 22
+ },
+ {
+  "code_commune": "77114",
+  "nom_commune": "Chevry-Cossigny",
+  "code_postal": "77173",
+  "latitude": 48.726192,
+  "longitude": 2.662768,
+  "ventes": 155
+ },
+ {
+  "code_commune": "77115",
+  "nom_commune": "Chevry-en-Sereine",
+  "code_postal": "77710",
+  "latitude": 48.252432,
+  "longitude": 2.946055,
+  "ventes": 13
+ },
+ {
+  "code_commune": "77116",
+  "nom_commune": "Choisy-en-Brie",
+  "code_postal": "77320",
+  "latitude": 48.758579,
+  "longitude": 3.217956,
+  "ventes": 33
+ },
+ {
+  "code_commune": "77099",
+  "nom_commune": "Château-Landon",
+  "code_postal": "77570",
+  "latitude": 48.148121,
+  "longitude": 2.699351,
+  "ventes": 101
+ },
+ {
+  "code_commune": "77098",
+  "nom_commune": "Châteaubleau",
+  "code_postal": "77370",
+  "latitude": 48.587871,
+  "longitude": 3.1078235000000003,
+  "ventes": 6
+ },
+ {
+  "code_commune": "77101",
+  "nom_commune": "Châtenay-sur-Seine",
+  "code_postal": "77126",
+  "latitude": 48.419241,
+  "longitude": 3.096641,
+  "ventes": 31
+ },
+ {
+  "code_commune": "77102",
+  "nom_commune": "Châtenoy",
+  "code_postal": "77167",
+  "latitude": 48.234311,
+  "longitude": 2.629565,
+  "ventes": 1
+ },
+ {
+  "code_commune": "77103",
+  "nom_commune": "Châtillon-la-Borde",
+  "code_postal": "77820",
+  "latitude": 48.529099,
+  "longitude": 2.837219,
+  "ventes": 7
+ },
+ {
+  "code_commune": "77104",
+  "nom_commune": "Châtres",
+  "code_postal": "77610",
+  "latitude": 48.711536,
+  "longitude": 2.807841,
+  "ventes": 23
+ },
+ {
+  "code_commune": "77117",
+  "nom_commune": "Citry",
+  "code_postal": "77730",
+  "latitude": 48.968237,
+  "longitude": 3.239259,
+  "ventes": 25
+ },
+ {
+  "code_commune": "77118",
+  "nom_commune": "Claye-Souilly",
+  "code_postal": "77410",
+  "latitude": 48.943101,
+  "longitude": 2.6827294999999998,
+  "ventes": 390
+ },
+ {
+  "code_commune": "77119",
+  "nom_commune": "Clos-Fontaine",
+  "code_postal": "77370",
+  "latitude": 48.606909,
+  "longitude": 3.0179685000000003,
+  "ventes": 4
+ },
+ {
+  "code_commune": "77120",
+  "nom_commune": "Cocherel",
+  "code_postal": "77440",
+  "latitude": 49.019363,
+  "longitude": 3.104006,
+  "ventes": 9
+ },
+ {
+  "code_commune": "77121",
+  "nom_commune": "Collégien",
+  "code_postal": "77090",
+  "latitude": 48.837091,
+  "longitude": 2.672914,
+  "ventes": 112
+ },
+ {
+  "code_commune": "77122",
+  "nom_commune": "Combs-la-Ville",
+  "code_postal": "77380",
+  "latitude": 48.663869,
+  "longitude": 2.564388,
+  "ventes": 688
+ },
+ {
+  "code_commune": "77123",
+  "nom_commune": "Compans",
+  "code_postal": "77290",
+  "latitude": 48.9892845,
+  "longitude": 2.6656500000000003,
+  "ventes": 4
+ },
+ {
+  "code_commune": "77124",
+  "nom_commune": "Conches-sur-Gondoire",
+  "code_postal": "77600",
+  "latitude": 48.8613145,
+  "longitude": 2.716676,
+  "ventes": 38
+ },
+ {
+  "code_commune": "77125",
+  "nom_commune": "Condé-Sainte-Libiaire",
+  "code_postal": "77450",
+  "latitude": 48.897608,
+  "longitude": 2.833056,
+  "ventes": 49
+ },
+ {
+  "code_commune": "77126",
+  "nom_commune": "Congis-sur-Thérouanne",
+  "code_postal": "77440",
+  "latitude": 49.007374,
+  "longitude": 2.9745925,
+  "ventes": 58
+ },
+ {
+  "code_commune": "77127",
+  "nom_commune": "Coubert",
+  "code_postal": "77170",
+  "latitude": 48.671656,
+  "longitude": 2.696232,
+  "ventes": 71
+ },
+ {
+  "code_commune": "77128",
+  "nom_commune": "Couilly-Pont-aux-Dames",
+  "code_postal": "77860",
+  "latitude": 48.884514,
+  "longitude": 2.857514,
+  "ventes": 29
+ },
+ {
+  "code_commune": "77129",
+  "nom_commune": "Coulombs-en-Valois",
+  "code_postal": "77840",
+  "latitude": 49.070157,
+  "longitude": 3.125863,
+  "ventes": 17
+ },
+ {
+  "code_commune": "77130",
+  "nom_commune": "Coulommes",
+  "code_postal": "77580",
+  "latitude": 48.891151,
+  "longitude": 2.928855,
+  "ventes": 11
+ },
+ {
+  "code_commune": "77131",
+  "nom_commune": "Coulommiers",
+  "code_postal": "77120",
+  "latitude": 48.811921,
+  "longitude": 3.084016,
+  "ventes": 498
+ },
+ {
+  "code_commune": "77132",
+  "nom_commune": "Coupvray",
+  "code_postal": "77700",
+  "latitude": 48.8928085,
+  "longitude": 2.795395,
+  "ventes": 78
+ },
+ {
+  "code_commune": "77133",
+  "nom_commune": "Courcelles-en-Bassée",
+  "code_postal": "77126",
+  "latitude": 48.409815,
+  "longitude": 3.055128,
+  "ventes": 5
+ },
+ {
+  "code_commune": "77134",
+  "nom_commune": "Courchamp",
+  "code_postal": "77560",
+  "latitude": 48.642486000000005,
+  "longitude": 3.2919525,
+  "ventes": 2
+ },
+ {
+  "code_commune": "77135",
+  "nom_commune": "Courpalay",
+  "code_postal": "77540",
+  "latitude": 48.648966,
+  "longitude": 2.958788,
+  "ventes": 33
+ },
+ {
+  "code_commune": "77136",
+  "nom_commune": "Courquetaine",
+  "code_postal": "77390",
+  "latitude": 48.678396,
+  "longitude": 2.745255,
+  "ventes": 6
+ },
+ {
+  "code_commune": "77137",
+  "nom_commune": "Courtacon",
+  "code_postal": "77560",
+  "latitude": 48.697541,
+  "longitude": 3.29206,
+  "ventes": 7
+ },
+ {
+  "code_commune": "77138",
+  "nom_commune": "Courtomer",
+  "code_postal": "77390",
+  "latitude": 48.655008499999994,
+  "longitude": 2.9025844999999997,
+  "ventes": 18
+ },
+ {
+  "code_commune": "77139",
+  "nom_commune": "Courtry",
+  "code_postal": "77181",
+  "latitude": 48.913204,
+  "longitude": 2.59759,
+  "ventes": 193
+ },
+ {
+  "code_commune": "77140",
+  "nom_commune": "Coutençon",
+  "code_postal": "77154",
+  "latitude": 48.470021,
+  "longitude": 2.996325,
+  "ventes": 5
+ },
+ {
+  "code_commune": "77141",
+  "nom_commune": "Coutevroult",
+  "code_postal": "77580",
+  "latitude": 48.861741499999994,
+  "longitude": 2.8553555,
+  "ventes": 32
+ },
+ {
+  "code_commune": "77145",
+  "nom_commune": "Crisenoy",
+  "code_postal": "77390",
+  "latitude": 48.595557,
+  "longitude": 2.7429699999999997,
+  "ventes": 22
+ },
+ {
+  "code_commune": "77146",
+  "nom_commune": "Croissy-Beaubourg",
+  "code_postal": "77183",
+  "latitude": 48.826622,
+  "longitude": 2.653601,
+  "ventes": 46
+ },
+ {
+  "code_commune": "77148",
+  "nom_commune": "Crouy-sur-Ourcq",
+  "code_postal": "77840",
+  "latitude": 49.09062,
+  "longitude": 3.075669,
+  "ventes": 62
+ },
+ {
+  "code_commune": "77144",
+  "nom_commune": "Crèvecœur-en-Brie",
+  "code_postal": "77610",
+  "latitude": 48.754877,
+  "longitude": 2.905727,
+  "ventes": 5
+ },
+ {
+  "code_commune": "77142",
+  "nom_commune": "Crécy-la-Chapelle",
+  "code_postal": "77580",
+  "latitude": 48.859299,
+  "longitude": 2.910227,
+  "ventes": 137
+ },
+ {
+  "code_commune": "77143",
+  "nom_commune": "Crégy-lès-Meaux",
+  "code_postal": "77124",
+  "latitude": 48.976408,
+  "longitude": 2.869331,
+  "ventes": 105
+ },
+ {
+  "code_commune": "77150",
+  "nom_commune": "Cuisy",
+  "code_postal": "77165",
+  "latitude": 49.019706,
+  "longitude": 2.773443,
+  "ventes": 7
+ },
+ {
+  "code_commune": "77065",
+  "nom_commune": "Cély",
+  "code_postal": "77930",
+  "latitude": 48.459823,
+  "longitude": 2.532362,
+  "ventes": 40
+ },
+ {
+  "code_commune": "77151",
+  "nom_commune": "Dagny",
+  "code_postal": "77320",
+  "latitude": 48.7169975,
+  "longitude": 3.167629,
+  "ventes": 6
+ },
+ {
+  "code_commune": "77152",
+  "nom_commune": "Dammarie-les-Lys",
+  "code_postal": "77190",
+  "latitude": 48.518964,
+  "longitude": 2.635127,
+  "ventes": 563
+ },
+ {
+  "code_commune": "77153",
+  "nom_commune": "Dammartin-en-Goële",
+  "code_postal": "77230",
+  "latitude": 49.054935,
+  "longitude": 2.682447,
+  "ventes": 345
+ },
+ {
+  "code_commune": "77154",
+  "nom_commune": "Dammartin-sur-Tigeaux",
+  "code_postal": "77163",
+  "latitude": 48.8191035,
+  "longitude": 2.9194455,
+  "ventes": 32
+ },
+ {
+  "code_commune": "77155",
+  "nom_commune": "Dampmart",
+  "code_postal": "77400",
+  "latitude": 48.8876785,
+  "longitude": 2.7363755,
+  "ventes": 92
+ },
+ {
+  "code_commune": "77156",
+  "nom_commune": "Darvault",
+  "code_postal": "77140",
+  "latitude": 48.270703,
+  "longitude": 2.73464,
+  "ventes": 27
+ },
+ {
+  "code_commune": "77157",
+  "nom_commune": "Dhuisy",
+  "code_postal": "77440",
+  "latitude": 49.038011499999996,
+  "longitude": 3.1600585,
+  "ventes": 10
+ },
+ {
+  "code_commune": "77158",
+  "nom_commune": "Diant",
+  "code_postal": "77940",
+  "latitude": 48.281865,
+  "longitude": 2.993214,
+  "ventes": 7
+ },
+ {
+  "code_commune": "77159",
+  "nom_commune": "Donnemarie-Dontilly",
+  "code_postal": "77520",
+  "latitude": 48.4785,
+  "longitude": 3.130081,
+  "ventes": 58
+ },
+ {
+  "code_commune": "77161",
+  "nom_commune": "Dormelles",
+  "code_postal": "77130",
+  "latitude": 48.3154585,
+  "longitude": 2.899188,
+  "ventes": 28
+ },
+ {
+  "code_commune": "77162",
+  "nom_commune": "Doue",
+  "code_postal": "77510",
+  "latitude": 48.866490999999996,
+  "longitude": 3.1634374999999997,
+  "ventes": 22
+ },
+ {
+  "code_commune": "77163",
+  "nom_commune": "Douy-la-Ramée",
+  "code_postal": "77139",
+  "latitude": 49.067187000000004,
+  "longitude": 2.882715,
+  "ventes": 4
+ },
+ {
+  "code_commune": "77171",
+  "nom_commune": "Esbly",
+  "code_postal": "77450",
+  "latitude": 48.901113,
+  "longitude": 2.8116054999999998,
+  "ventes": 208
+ },
+ {
+  "code_commune": "77172",
+  "nom_commune": "Esmans",
+  "code_postal": "77940",
+  "latitude": 48.348285,
+  "longitude": 2.976401,
+  "ventes": 21
+ },
+ {
+  "code_commune": "77174",
+  "nom_commune": "Everly",
+  "code_postal": "77157",
+  "latitude": 48.466713,
+  "longitude": 3.248542,
+  "ventes": 14
+ },
+ {
+  "code_commune": "77176",
+  "nom_commune": "Faremoutiers",
+  "code_postal": "77515",
+  "latitude": 48.799530000000004,
+  "longitude": 2.9954169999999998,
+  "ventes": 84
+ },
+ {
+  "code_commune": "77177",
+  "nom_commune": "Favières",
+  "code_postal": "77220",
+  "latitude": 48.765248,
+  "longitude": 2.7755235000000003,
+  "ventes": 28
+ },
+ {
+  "code_commune": "77178",
+  "nom_commune": "Faÿ-lès-Nemours",
+  "code_postal": "77167",
+  "latitude": 48.231782,
+  "longitude": 2.6760145,
+  "ventes": 22
+ },
+ {
+  "code_commune": "77181",
+  "nom_commune": "Ferrières-en-Brie",
+  "code_postal": "77164",
+  "latitude": 48.822502,
+  "longitude": 2.707143,
+  "ventes": 173
+ },
+ {
+  "code_commune": "77184",
+  "nom_commune": "Flagy",
+  "code_postal": "77940",
+  "latitude": 48.312017,
+  "longitude": 2.9223935,
+  "ventes": 16
+ },
+ {
+  "code_commune": "77185",
+  "nom_commune": "Fleury-en-Bière",
+  "code_postal": "77930",
+  "latitude": 48.4467895,
+  "longitude": 2.5503735,
+  "ventes": 16
+ },
+ {
+  "code_commune": "77187",
+  "nom_commune": "Fontaine-Fourches",
+  "code_postal": "77480",
+  "latitude": 48.413803,
+  "longitude": 3.391886,
+  "ventes": 20
+ },
+ {
+  "code_commune": "77188",
+  "nom_commune": "Fontaine-le-Port",
+  "code_postal": "77590",
+  "latitude": 48.486195,
+  "longitude": 2.758377,
+  "ventes": 21
+ },
+ {
+  "code_commune": "77186",
+  "nom_commune": "Fontainebleau",
+  "code_postal": "77300",
+  "latitude": 48.407574,
+  "longitude": 2.7010864999999997,
+  "ventes": 734
+ },
+ {
+  "code_commune": "77190",
+  "nom_commune": "Fontains",
+  "code_postal": "77370",
+  "latitude": 48.527433,
+  "longitude": 3.0023685,
+  "ventes": 6
+ },
+ {
+  "code_commune": "77191",
+  "nom_commune": "Fontenailles",
+  "code_postal": "77370",
+  "latitude": 48.5525655,
+  "longitude": 2.953065,
+  "ventes": 20
+ },
+ {
+  "code_commune": "77192",
+  "nom_commune": "Fontenay-Trésigny",
+  "code_postal": "77610",
+  "latitude": 48.705872,
+  "longitude": 2.871464,
+  "ventes": 182
+ },
+ {
+  "code_commune": "77193",
+  "nom_commune": "Forfry",
+  "code_postal": "77165",
+  "latitude": 49.057536999999996,
+  "longitude": 2.8465285,
+  "ventes": 4
+ },
+ {
+  "code_commune": "77194",
+  "nom_commune": "Forges",
+  "code_postal": "77130",
+  "latitude": 48.4180535,
+  "longitude": 2.9592935000000002,
+  "ventes": 6
+ },
+ {
+  "code_commune": "77195",
+  "nom_commune": "Fouju",
+  "code_postal": "77390",
+  "latitude": 48.585353,
+  "longitude": 2.777476,
+  "ventes": 25
+ },
+ {
+  "code_commune": "77196",
+  "nom_commune": "Fresnes-sur-Marne",
+  "code_postal": "77410",
+  "latitude": 48.939587,
+  "longitude": 2.742108,
+  "ventes": 35
+ },
+ {
+  "code_commune": "77198",
+  "nom_commune": "Fromont",
+  "code_postal": "77760",
+  "latitude": 48.255878,
+  "longitude": 2.502012,
+  "ventes": 3
+ },
+ {
+  "code_commune": "77197",
+  "nom_commune": "Frétoy",
+  "code_postal": "77320",
+  "latitude": 48.701921,
+  "longitude": 3.202431,
+  "ventes": 4
+ },
+ {
+  "code_commune": "77199",
+  "nom_commune": "Fublaines",
+  "code_postal": "77470",
+  "latitude": 48.9371765,
+  "longitude": 2.935387,
+  "ventes": 36
+ },
+ {
+  "code_commune": "77179",
+  "nom_commune": "Féricy",
+  "code_postal": "77133",
+  "latitude": 48.457208,
+  "longitude": 2.800824,
+  "ventes": 15
+ },
+ {
+  "code_commune": "77180",
+  "nom_commune": "Férolles-Attilly",
+  "code_postal": "77150",
+  "latitude": 48.732076,
+  "longitude": 2.630188,
+  "ventes": 9
+ },
+ {
+  "code_commune": "77200",
+  "nom_commune": "Garentreville",
+  "code_postal": "77890",
+  "latitude": 48.236358,
+  "longitude": 2.5491495000000004,
+  "ventes": 2
+ },
+ {
+  "code_commune": "77201",
+  "nom_commune": "Gastins",
+  "code_postal": "77370",
+  "latitude": 48.63055,
+  "longitude": 3.021223,
+  "ventes": 23
+ },
+ {
+  "code_commune": "77203",
+  "nom_commune": "Germigny-l'Évêque",
+  "code_postal": "77910",
+  "latitude": 48.992939,
+  "longitude": 2.9446225,
+  "ventes": 18
+ },
+ {
+  "code_commune": "77204",
+  "nom_commune": "Germigny-sous-Coulombs",
+  "code_postal": "77840",
+  "latitude": 49.063794,
+  "longitude": 3.158741,
+  "ventes": 6
+ },
+ {
+  "code_commune": "77205",
+  "nom_commune": "Gesvres-le-Chapitre",
+  "code_postal": "77165",
+  "latitude": 49.0445285,
+  "longitude": 2.8508620000000002,
+  "ventes": 2
+ },
+ {
+  "code_commune": "77206",
+  "nom_commune": "Giremoutiers",
+  "code_postal": "77120",
+  "latitude": 48.849213500000005,
+  "longitude": 3.0378895000000004,
+  "ventes": 2
+ },
+ {
+  "code_commune": "77207",
+  "nom_commune": "Gironville",
+  "code_postal": "77890",
+  "latitude": 48.185365,
+  "longitude": 2.527682,
+  "ventes": 5
+ },
+ {
+  "code_commune": "77208",
+  "nom_commune": "Gouaix",
+  "code_postal": "77114",
+  "latitude": 48.478127,
+  "longitude": 3.292869,
+  "ventes": 44
+ },
+ {
+  "code_commune": "77209",
+  "nom_commune": "Gouvernes",
+  "code_postal": "77400",
+  "latitude": 48.860324,
+  "longitude": 2.694226,
+  "ventes": 25
+ },
+ {
+  "code_commune": "77211",
+  "nom_commune": "Grandpuits-Bailly-Carrois",
+  "code_postal": "77720",
+  "latitude": 48.582554,
+  "longitude": 2.96854,
+  "ventes": 24
+ },
+ {
+  "code_commune": "77212",
+  "nom_commune": "Gravon",
+  "code_postal": "77118",
+  "latitude": 48.3996715,
+  "longitude": 3.1196405,
+  "ventes": 4
+ },
+ {
+  "code_commune": "77214",
+  "nom_commune": "Gressy",
+  "code_postal": "77410",
+  "latitude": 48.964644,
+  "longitude": 2.672474,
+  "ventes": 13
+ },
+ {
+  "code_commune": "77215",
+  "nom_commune": "Gretz-Armainvilliers",
+  "code_postal": "77220",
+  "latitude": 48.739635,
+  "longitude": 2.730376,
+  "ventes": 259
+ },
+ {
+  "code_commune": "77216",
+  "nom_commune": "Grez-sur-Loing",
+  "code_postal": "77880",
+  "latitude": 48.31334,
+  "longitude": 2.687799,
+  "ventes": 39
+ },
+ {
+  "code_commune": "77217",
+  "nom_commune": "Grisy-Suisnes",
+  "code_postal": "77166",
+  "latitude": 48.685463,
+  "longitude": 2.666479,
+  "ventes": 100
+ },
+ {
+  "code_commune": "77218",
+  "nom_commune": "Grisy-sur-Seine",
+  "code_postal": "77480",
+  "latitude": 48.4380715,
+  "longitude": 3.3177595,
+  "ventes": 6
+ },
+ {
+  "code_commune": "77220",
+  "nom_commune": "Guercheville",
+  "code_postal": "77760",
+  "latitude": 48.259165,
+  "longitude": 2.556685,
+  "ventes": 7
+ },
+ {
+  "code_commune": "77221",
+  "nom_commune": "Guermantes",
+  "code_postal": "77600",
+  "latitude": 48.852826,
+  "longitude": 2.71434,
+  "ventes": 23
+ },
+ {
+  "code_commune": "77222",
+  "nom_commune": "Guignes",
+  "code_postal": "77390",
+  "latitude": 48.6343,
+  "longitude": 2.7986685,
+  "ventes": 156
+ },
+ {
+  "code_commune": "77223",
+  "nom_commune": "Gurcy-le-Châtel",
+  "code_postal": "77520",
+  "latitude": 48.469087,
+  "longitude": 3.091755,
+  "ventes": 11
+ },
+ {
+  "code_commune": "77219",
+  "nom_commune": "Guérard",
+  "code_postal": "77580",
+  "latitude": 48.824801,
+  "longitude": 2.950862,
+  "ventes": 86
+ },
+ {
+  "code_commune": "77224",
+  "nom_commune": "Hautefeuille",
+  "code_postal": "77515",
+  "latitude": 48.767654,
+  "longitude": 2.965796,
+  "ventes": 1
+ },
+ {
+  "code_commune": "77227",
+  "nom_commune": "Hermé",
+  "code_postal": "77114",
+  "latitude": 48.483239,
+  "longitude": 3.354259,
+  "ventes": 14
+ },
+ {
+  "code_commune": "77228",
+  "nom_commune": "Hondevilliers",
+  "code_postal": "77510",
+  "latitude": 48.8994085,
+  "longitude": 3.3102479999999996,
+  "ventes": 12
+ },
+ {
+  "code_commune": "77226",
+  "nom_commune": "Héricy",
+  "code_postal": "77850",
+  "latitude": 48.446923,
+  "longitude": 2.7670380000000003,
+  "ventes": 76
+ },
+ {
+  "code_commune": "77230",
+  "nom_commune": "Ichy",
+  "code_postal": "77890",
+  "latitude": 48.202933,
+  "longitude": 2.546708,
+  "ventes": 7
+ },
+ {
+  "code_commune": "77231",
+  "nom_commune": "Isles-les-Meldeuses",
+  "code_postal": "77440",
+  "latitude": 48.998821500000005,
+  "longitude": 3.00544,
+  "ventes": 14
+ },
+ {
+  "code_commune": "77232",
+  "nom_commune": "Isles-lès-Villenoy",
+  "code_postal": "77450",
+  "latitude": 48.912051500000004,
+  "longitude": 2.827204,
+  "ventes": 28
+ },
+ {
+  "code_commune": "77233",
+  "nom_commune": "Iverny",
+  "code_postal": "77165",
+  "latitude": 49.000389,
+  "longitude": 2.789014,
+  "ventes": 17
+ },
+ {
+  "code_commune": "77234",
+  "nom_commune": "Jablines",
+  "code_postal": "77450",
+  "latitude": 48.91857,
+  "longitude": 2.762441,
+  "ventes": 11
+ },
+ {
+  "code_commune": "77235",
+  "nom_commune": "Jaignes",
+  "code_postal": "77440",
+  "latitude": 48.9924475,
+  "longitude": 3.056053,
+  "ventes": 16
+ },
+ {
+  "code_commune": "77236",
+  "nom_commune": "Jaulnes",
+  "code_postal": "77480",
+  "latitude": 48.41851,
+  "longitude": 3.273534,
+  "ventes": 13
+ },
+ {
+  "code_commune": "77237",
+  "nom_commune": "Jossigny",
+  "code_postal": "77600",
+  "latitude": 48.838052000000005,
+  "longitude": 2.753336,
+  "ventes": 18
+ },
+ {
+  "code_commune": "77238",
+  "nom_commune": "Jouarre",
+  "code_postal": "77640",
+  "latitude": 48.926729,
+  "longitude": 3.13085,
+  "ventes": 102
+ },
+ {
+  "code_commune": "77239",
+  "nom_commune": "Jouy-le-Châtel",
+  "code_postal": "77970",
+  "latitude": 48.665175,
+  "longitude": 3.128291,
+  "ventes": 35
+ },
+ {
+  "code_commune": "77240",
+  "nom_commune": "Jouy-sur-Morin",
+  "code_postal": "77320",
+  "latitude": 48.794523,
+  "longitude": 3.271742,
+  "ventes": 41
+ },
+ {
+  "code_commune": "77241",
+  "nom_commune": "Juilly",
+  "code_postal": "77230",
+  "latitude": 49.013643,
+  "longitude": 2.707005,
+  "ventes": 51
+ },
+ {
+  "code_commune": "77242",
+  "nom_commune": "Jutigny",
+  "code_postal": "77650",
+  "latitude": 48.4986895,
+  "longitude": 3.2319430000000002,
+  "ventes": 20
+ },
+ {
+  "code_commune": "77054",
+  "nom_commune": "La Brosse-Montceaux",
+  "code_postal": "77940",
+  "latitude": 48.3446155,
+  "longitude": 3.02007,
+  "ventes": 16
+ },
+ {
+  "code_commune": "77063",
+  "nom_commune": "La Celle-sur-Morin",
+  "code_postal": "77515",
+  "latitude": 48.802899499999995,
+  "longitude": 2.9705355,
+  "ventes": 28
+ },
+ {
+  "code_commune": "77086",
+  "nom_commune": "La Chapelle-Gauthier",
+  "code_postal": "77720",
+  "latitude": 48.5493655,
+  "longitude": 2.898038,
+  "ventes": 32
+ },
+ {
+  "code_commune": "77087",
+  "nom_commune": "La Chapelle-Iger",
+  "code_postal": "77540",
+  "latitude": 48.652852,
+  "longitude": 2.988497,
+  "ventes": 5
+ },
+ {
+  "code_commune": "77093",
+  "nom_commune": "La Chapelle-Moutils",
+  "code_postal": "77320",
+  "latitude": 48.770196,
+  "longitude": 3.386629,
+  "ventes": 5
+ },
+ {
+  "code_commune": "77089",
+  "nom_commune": "La Chapelle-Rablais",
+  "code_postal": "77370",
+  "latitude": 48.509695,
+  "longitude": 2.946485,
+  "ventes": 15
+ },
+ {
+  "code_commune": "77090",
+  "nom_commune": "La Chapelle-Saint-Sulpice",
+  "code_postal": "77160",
+  "latitude": 48.554903,
+  "longitude": 3.178756,
+  "ventes": 5
+ },
+ {
+  "code_commune": "77088",
+  "nom_commune": "La Chapelle-la-Reine",
+  "code_postal": "77760",
+  "latitude": 48.318188500000005,
+  "longitude": 2.5710915,
+  "ventes": 56
+ },
+ {
+  "code_commune": "77147",
+  "nom_commune": "La Croix-en-Brie",
+  "code_postal": "77370",
+  "latitude": 48.59292,
+  "longitude": 3.0743514999999997,
+  "ventes": 24
+ },
+ {
+  "code_commune": "77182",
+  "nom_commune": "La Ferté-Gaucher",
+  "code_postal": "77320",
+  "latitude": 48.780234500000006,
+  "longitude": 3.305787,
+  "ventes": 144
+ },
+ {
+  "code_commune": "77183",
+  "nom_commune": "La Ferté-sous-Jouarre",
+  "code_postal": "77260",
+  "latitude": 48.948445,
+  "longitude": 3.129231,
+  "ventes": 363
+ },
+ {
+  "code_commune": "77202",
+  "nom_commune": "La Genevraye",
+  "code_postal": "77690",
+  "latitude": 48.317951,
+  "longitude": 2.749939,
+  "ventes": 23
+ },
+ {
+  "code_commune": "77210",
+  "nom_commune": "La Grande-Paroisse",
+  "code_postal": "77130",
+  "latitude": 48.384146,
+  "longitude": 2.9024140000000003,
+  "ventes": 78
+ },
+ {
+  "code_commune": "77225",
+  "nom_commune": "La Haute-Maison",
+  "code_postal": "77580",
+  "latitude": 48.8749445,
+  "longitude": 3.024537,
+  "ventes": 2
+ },
+ {
+  "code_commune": "77229",
+  "nom_commune": "La Houssaye-en-Brie",
+  "code_postal": "77610",
+  "latitude": 48.754666,
+  "longitude": 2.8743600000000002,
+  "ventes": 30
+ },
+ {
+  "code_commune": "77267",
+  "nom_commune": "La Madeleine-sur-Loing",
+  "code_postal": "77570",
+  "latitude": 48.206346,
+  "longitude": 2.701628,
+  "ventes": 5
+ },
+ {
+  "code_commune": "77389",
+  "nom_commune": "La Rochette",
+  "code_postal": "77000",
+  "latitude": 48.519125,
+  "longitude": 2.660412,
+  "ventes": 128
+ },
+ {
+  "code_commune": "77467",
+  "nom_commune": "La Tombe",
+  "code_postal": "77130",
+  "latitude": 48.388208,
+  "longitude": 3.088954,
+  "ventes": 9
+ },
+ {
+  "code_commune": "77472",
+  "nom_commune": "La Trétoire",
+  "code_postal": "77510",
+  "latitude": 48.880675,
+  "longitude": 3.243358,
+  "ventes": 7
+ },
+ {
+  "code_commune": "77243",
+  "nom_commune": "Lagny-sur-Marne",
+  "code_postal": "77400",
+  "latitude": 48.877208,
+  "longitude": 2.705969,
+  "ventes": 801
+ },
+ {
+  "code_commune": "77244",
+  "nom_commune": "Larchant",
+  "code_postal": "77760",
+  "latitude": 48.2845865,
+  "longitude": 2.5967895,
+  "ventes": 24
+ },
+ {
+  "code_commune": "77245",
+  "nom_commune": "Laval-en-Brie",
+  "code_postal": "77148",
+  "latitude": 48.424907,
+  "longitude": 2.998162,
+  "ventes": 9
+ },
+ {
+  "code_commune": "77100",
+  "nom_commune": "Le Châtelet-en-Brie",
+  "code_postal": "77820",
+  "latitude": 48.504301,
+  "longitude": 2.7856795,
+  "ventes": 104
+ },
+ {
+  "code_commune": "77291",
+  "nom_commune": "Le Mesnil-Amelot",
+  "code_postal": "77990",
+  "latitude": 49.018284,
+  "longitude": 2.591498,
+  "ventes": 19
+ },
+ {
+  "code_commune": "77285",
+  "nom_commune": "Le Mée-sur-Seine",
+  "code_postal": "77350",
+  "latitude": 48.542833,
+  "longitude": 2.633995,
+  "ventes": 372
+ },
+ {
+  "code_commune": "77363",
+  "nom_commune": "Le Pin",
+  "code_postal": "77181",
+  "latitude": 48.914636,
+  "longitude": 2.6303845,
+  "ventes": 58
+ },
+ {
+  "code_commune": "77365",
+  "nom_commune": "Le Plessis-Feu-Aussoux",
+  "code_postal": "77540",
+  "latitude": 48.715294,
+  "longitude": 3.031282,
+  "ventes": 11
+ },
+ {
+  "code_commune": "77367",
+  "nom_commune": "Le Plessis-Placy",
+  "code_postal": "77440",
+  "latitude": 49.048561,
+  "longitude": 2.985277,
+  "ventes": 4
+ },
+ {
+  "code_commune": "77364",
+  "nom_commune": "Le Plessis-aux-Bois",
+  "code_postal": "77165",
+  "latitude": 48.99791,
+  "longitude": 2.775003,
+  "ventes": 1
+ },
+ {
+  "code_commune": "77366",
+  "nom_commune": "Le Plessis-l'Évêque",
+  "code_postal": "77165",
+  "latitude": 49.008166,
+  "longitude": 2.7834295,
+  "ventes": 10
+ },
+ {
+  "code_commune": "77485",
+  "nom_commune": "Le Vaudoué",
+  "code_postal": "77123",
+  "latitude": 48.355911,
+  "longitude": 2.519013,
+  "ventes": 14
+ },
+ {
+  "code_commune": "77091",
+  "nom_commune": "Les Chapelles-Bourbon",
+  "code_postal": "77610",
+  "latitude": 48.7425015,
+  "longitude": 2.841332,
+  "ventes": 6
+ },
+ {
+  "code_commune": "77275",
+  "nom_commune": "Les Marêts",
+  "code_postal": "77560",
+  "latitude": 48.66866,
+  "longitude": 3.3216005,
+  "ventes": 4
+ },
+ {
+  "code_commune": "77347",
+  "nom_commune": "Les Ormes-sur-Voulzie",
+  "code_postal": "77134",
+  "latitude": 48.462110499999994,
+  "longitude": 3.225264,
+  "ventes": 14
+ },
+ {
+  "code_commune": "77165",
+  "nom_commune": "Les Écrennes",
+  "code_postal": "77820",
+  "latitude": 48.503869,
+  "longitude": 2.860457,
+  "ventes": 9
+ },
+ {
+  "code_commune": "77247",
+  "nom_commune": "Lescherolles",
+  "code_postal": "77320",
+  "latitude": 48.761034,
+  "longitude": 3.3447275000000003,
+  "ventes": 12
+ },
+ {
+  "code_commune": "77248",
+  "nom_commune": "Lesches",
+  "code_postal": "77450",
+  "latitude": 48.9081255,
+  "longitude": 2.7801285,
+  "ventes": 18
+ },
+ {
+  "code_commune": "77250",
+  "nom_commune": "Leudon-en-Brie",
+  "code_postal": "77320",
+  "latitude": 48.733842,
+  "longitude": 3.273878,
+  "ventes": 3
+ },
+ {
+  "code_commune": "77251",
+  "nom_commune": "Lieusaint",
+  "code_postal": "77127",
+  "latitude": 48.631871,
+  "longitude": 2.552511,
+  "ventes": 455
+ },
+ {
+  "code_commune": "77252",
+  "nom_commune": "Limoges-Fourches",
+  "code_postal": "77550",
+  "latitude": 48.626812,
+  "longitude": 2.665771,
+  "ventes": 11
+ },
+ {
+  "code_commune": "77253",
+  "nom_commune": "Lissy",
+  "code_postal": "77550",
+  "latitude": 48.626905,
+  "longitude": 2.695404,
+  "ventes": 11
+ },
+ {
+  "code_commune": "77254",
+  "nom_commune": "Liverdy-en-Brie",
+  "code_postal": "77220",
+  "latitude": 48.698315,
+  "longitude": 2.773284,
+  "ventes": 39
+ },
+ {
+  "code_commune": "77255",
+  "nom_commune": "Livry-sur-Seine",
+  "code_postal": "77000",
+  "latitude": 48.511314999999996,
+  "longitude": 2.6830235,
+  "ventes": 54
+ },
+ {
+  "code_commune": "77256",
+  "nom_commune": "Lizines",
+  "code_postal": "77650",
+  "latitude": 48.525829,
+  "longitude": 3.1789995,
+  "ventes": 8
+ },
+ {
+  "code_commune": "77257",
+  "nom_commune": "Lizy-sur-Ourcq",
+  "code_postal": "77440",
+  "latitude": 49.025203,
+  "longitude": 3.021719,
+  "ventes": 91
+ },
+ {
+  "code_commune": "77258",
+  "nom_commune": "Lognes",
+  "code_postal": "77185",
+  "latitude": 48.838256,
+  "longitude": 2.638919,
+  "ventes": 346
+ },
+ {
+  "code_commune": "77259",
+  "nom_commune": "Longperrier",
+  "code_postal": "77230",
+  "latitude": 49.05193,
+  "longitude": 2.662582,
+  "ventes": 71
+ },
+ {
+  "code_commune": "77260",
+  "nom_commune": "Longueville",
+  "code_postal": "77650",
+  "latitude": 48.517265,
+  "longitude": 3.244393,
+  "ventes": 23
+ },
+ {
+  "code_commune": "77261",
+  "nom_commune": "Lorrez-le-Bocage-Préaux",
+  "code_postal": "77710",
+  "latitude": 48.237008,
+  "longitude": 2.900895,
+  "ventes": 27
+ },
+ {
+  "code_commune": "77262",
+  "nom_commune": "Louan-Villegruis-Fontaine",
+  "code_postal": "77560",
+  "latitude": 48.603187,
+  "longitude": 3.472168,
+  "ventes": 13
+ },
+ {
+  "code_commune": "77263",
+  "nom_commune": "Luisetaines",
+  "code_postal": "77520",
+  "latitude": 48.468601500000005,
+  "longitude": 3.1803045,
+  "ventes": 8
+ },
+ {
+  "code_commune": "77264",
+  "nom_commune": "Lumigny-Nesles-Ormeaux",
+  "code_postal": "77540",
+  "latitude": 48.718706499999996,
+  "longitude": 2.9560135,
+  "ventes": 26
+ },
+ {
+  "code_commune": "77265",
+  "nom_commune": "Luzancy",
+  "code_postal": "77138",
+  "latitude": 48.972751,
+  "longitude": 3.185976,
+  "ventes": 25
+ },
+ {
+  "code_commune": "77246",
+  "nom_commune": "Léchelle",
+  "code_postal": "77171",
+  "latitude": 48.5755415,
+  "longitude": 3.3906134999999997,
+  "ventes": 8
+ },
+ {
+  "code_commune": "77249",
+  "nom_commune": "Lésigny",
+  "code_postal": "77150",
+  "latitude": 48.744391,
+  "longitude": 2.602409,
+  "ventes": 161
+ },
+ {
+  "code_commune": "77266",
+  "nom_commune": "Machault",
+  "code_postal": "77133",
+  "latitude": 48.455682,
+  "longitude": 2.829777,
+  "ventes": 16
+ },
+ {
+  "code_commune": "77268",
+  "nom_commune": "Magny-le-Hongre",
+  "code_postal": "77700",
+  "latitude": 48.867138,
+  "longitude": 2.814469,
+  "ventes": 272
+ },
+ {
+  "code_commune": "77269",
+  "nom_commune": "Maincy",
+  "code_postal": "77950",
+  "latitude": 48.549328,
+  "longitude": 2.7013024999999997,
+  "ventes": 52
+ },
+ {
+  "code_commune": "77272",
+  "nom_commune": "Maison-Rouge",
+  "code_postal": "77370",
+  "latitude": 48.55858,
+  "longitude": 3.150056,
+  "ventes": 16
+ },
+ {
+  "code_commune": "77270",
+  "nom_commune": "Maisoncelles-en-Brie",
+  "code_postal": "77580",
+  "latitude": 48.863432,
+  "longitude": 2.991249,
+  "ventes": 17
+ },
+ {
+  "code_commune": "77271",
+  "nom_commune": "Maisoncelles-en-Gâtinais",
+  "code_postal": "77570",
+  "latitude": 48.183336,
+  "longitude": 2.631505,
+  "ventes": 1
+ },
+ {
+  "code_commune": "77273",
+  "nom_commune": "Marchémoret",
+  "code_postal": "77230",
+  "latitude": 49.050225499999996,
+  "longitude": 2.7721454999999997,
+  "ventes": 16
+ },
+ {
+  "code_commune": "77274",
+  "nom_commune": "Marcilly",
+  "code_postal": "77139",
+  "latitude": 49.03665,
+  "longitude": 2.876869,
+  "ventes": 27
+ },
+ {
+  "code_commune": "77276",
+  "nom_commune": "Mareuil-lès-Meaux",
+  "code_postal": "77100",
+  "latitude": 48.927171,
+  "longitude": 2.8605945,
+  "ventes": 60
+ },
+ {
+  "code_commune": "77277",
+  "nom_commune": "Marles-en-Brie",
+  "code_postal": "77610",
+  "latitude": 48.7280965,
+  "longitude": 2.8790240000000002,
+  "ventes": 36
+ },
+ {
+  "code_commune": "77278",
+  "nom_commune": "Marolles-en-Brie",
+  "code_postal": "77120",
+  "latitude": 48.777539,
+  "longitude": 3.167824,
+  "ventes": 7
+ },
+ {
+  "code_commune": "77279",
+  "nom_commune": "Marolles-sur-Seine",
+  "code_postal": "77130",
+  "latitude": 48.3858,
+  "longitude": 3.031047,
+  "ventes": 27
+ },
+ {
+  "code_commune": "77280",
+  "nom_commune": "Mary-sur-Marne",
+  "code_postal": "77440",
+  "latitude": 49.015542,
+  "longitude": 3.027582,
+  "ventes": 35
+ },
+ {
+  "code_commune": "77281",
+  "nom_commune": "Mauperthuis",
+  "code_postal": "77120",
+  "latitude": 48.767722,
+  "longitude": 3.038082,
+  "ventes": 16
+ },
+ {
+  "code_commune": "77282",
+  "nom_commune": "Mauregard",
+  "code_postal": "77990",
+  "latitude": 49.033337,
+  "longitude": 2.578857,
+  "ventes": 2
+ },
+ {
+  "code_commune": "77283",
+  "nom_commune": "May-en-Multien",
+  "code_postal": "77145",
+  "latitude": 49.0723785,
+  "longitude": 3.0268629999999996,
+  "ventes": 22
+ },
+ {
+  "code_commune": "77284",
+  "nom_commune": "Meaux",
+  "code_postal": "77100",
+  "latitude": 48.954909,
+  "longitude": 2.888134,
+  "ventes": 1561
+ },
+ {
+  "code_commune": "77286",
+  "nom_commune": "Meigneux",
+  "code_postal": "77520",
+  "latitude": 48.512056,
+  "longitude": 3.1040765,
+  "ventes": 4
+ },
+ {
+  "code_commune": "77287",
+  "nom_commune": "Meilleray",
+  "code_postal": "77320",
+  "latitude": 48.7885195,
+  "longitude": 3.4253315,
+  "ventes": 8
+ },
+ {
+  "code_commune": "77288",
+  "nom_commune": "Melun",
+  "code_postal": "77000",
+  "latitude": 48.540224,
+  "longitude": 2.659111,
+  "ventes": 1374
+ },
+ {
+  "code_commune": "77289",
+  "nom_commune": "Melz-sur-Seine",
+  "code_postal": "77171",
+  "latitude": 48.504501000000005,
+  "longitude": 3.3867065,
+  "ventes": 10
+ },
+ {
+  "code_commune": "77292",
+  "nom_commune": "Messy",
+  "code_postal": "77410",
+  "latitude": 48.966877,
+  "longitude": 2.700688,
+  "ventes": 39
+ },
+ {
+  "code_commune": "77293",
+  "nom_commune": "Misy-sur-Yonne",
+  "code_postal": "77130",
+  "latitude": 48.359424000000004,
+  "longitude": 3.094215,
+  "ventes": 30
+ },
+ {
+  "code_commune": "77294",
+  "nom_commune": "Mitry-Mory",
+  "code_postal": "77290",
+  "latitude": 48.9601865,
+  "longitude": 2.599526,
+  "ventes": 470
+ },
+ {
+  "code_commune": "77295",
+  "nom_commune": "Moisenay",
+  "code_postal": "77950",
+  "latitude": 48.561840000000004,
+  "longitude": 2.737673,
+  "ventes": 22
+ },
+ {
+  "code_commune": "77296",
+  "nom_commune": "Moissy-Cramayel",
+  "code_postal": "77550",
+  "latitude": 48.628209,
+  "longitude": 2.587886,
+  "ventes": 522
+ },
+ {
+  "code_commune": "77297",
+  "nom_commune": "Mondreville",
+  "code_postal": "77570",
+  "latitude": 48.146798,
+  "longitude": 2.609697,
+  "ventes": 5
+ },
+ {
+  "code_commune": "77298",
+  "nom_commune": "Mons-en-Montois",
+  "code_postal": "77520",
+  "latitude": 48.489588,
+  "longitude": 3.148671,
+  "ventes": 7
+ },
+ {
+  "code_commune": "77300",
+  "nom_commune": "Montceaux-lès-Meaux",
+  "code_postal": "77470",
+  "latitude": 48.9414745,
+  "longitude": 2.9874305,
+  "ventes": 14
+ },
+ {
+  "code_commune": "77301",
+  "nom_commune": "Montceaux-lès-Provins",
+  "code_postal": "77151",
+  "latitude": 48.694936,
+  "longitude": 3.4421375000000003,
+  "ventes": 12
+ },
+ {
+  "code_commune": "77302",
+  "nom_commune": "Montcourt-Fromonville",
+  "code_postal": "77140",
+  "latitude": 48.304860000000005,
+  "longitude": 2.703296,
+  "ventes": 64
+ },
+ {
+  "code_commune": "77303",
+  "nom_commune": "Montdauphin",
+  "code_postal": "77320",
+  "latitude": 48.852262,
+  "longitude": 3.427177,
+  "ventes": 3
+ },
+ {
+  "code_commune": "77304",
+  "nom_commune": "Montenils",
+  "code_postal": "77320",
+  "latitude": 48.844385,
+  "longitude": 3.478299,
+  "ventes": 1
+ },
+ {
+  "code_commune": "77305",
+  "nom_commune": "Montereau-Fault-Yonne",
+  "code_postal": "77130",
+  "latitude": 48.385685,
+  "longitude": 2.95356,
+  "ventes": 410
+ },
+ {
+  "code_commune": "77306",
+  "nom_commune": "Montereau-sur-le-Jard",
+  "code_postal": "77950",
+  "latitude": 48.595563,
+  "longitude": 2.68467,
+  "ventes": 6
+ },
+ {
+  "code_commune": "77308",
+  "nom_commune": "Montgé-en-Goële",
+  "code_postal": "77230",
+  "latitude": 49.0274775,
+  "longitude": 2.748916,
+  "ventes": 26
+ },
+ {
+  "code_commune": "77309",
+  "nom_commune": "Monthyon",
+  "code_postal": "77122",
+  "latitude": 49.0077945,
+  "longitude": 2.8287255,
+  "ventes": 54
+ },
+ {
+  "code_commune": "77311",
+  "nom_commune": "Montigny-Lencoup",
+  "code_postal": "77520",
+  "latitude": 48.452619999999996,
+  "longitude": 3.0600224999999996,
+  "ventes": 36
+ },
+ {
+  "code_commune": "77310",
+  "nom_commune": "Montigny-le-Guesdier",
+  "code_postal": "77480",
+  "latitude": 48.384013,
+  "longitude": 3.254036,
+  "ventes": 9
+ },
+ {
+  "code_commune": "77312",
+  "nom_commune": "Montigny-sur-Loing",
+  "code_postal": "77690",
+  "latitude": 48.337657,
+  "longitude": 2.743255,
+  "ventes": 87
+ },
+ {
+  "code_commune": "77313",
+  "nom_commune": "Montmachoux",
+  "code_postal": "77940",
+  "latitude": 48.31791,
+  "longitude": 2.99276,
+  "ventes": 7
+ },
+ {
+  "code_commune": "77314",
+  "nom_commune": "Montolivet",
+  "code_postal": "77320",
+  "latitude": 48.826972,
+  "longitude": 3.412667,
+  "ventes": 4
+ },
+ {
+  "code_commune": "77315",
+  "nom_commune": "Montry",
+  "code_postal": "77450",
+  "latitude": 48.886801,
+  "longitude": 2.828639,
+  "ventes": 137
+ },
+ {
+  "code_commune": "77307",
+  "nom_commune": "Montévrain",
+  "code_postal": "77144",
+  "latitude": 48.859272,
+  "longitude": 2.760531,
+  "ventes": 626
+ },
+ {
+  "code_commune": "77316",
+  "nom_commune": "Moret-Loing-et-Orvanne",
+  "code_postal": "77250",
+  "latitude": 48.3737765,
+  "longitude": 2.810289,
+  "ventes": 404
+ },
+ {
+  "code_commune": "77317",
+  "nom_commune": "Mormant",
+  "code_postal": "77720",
+  "latitude": 48.608891,
+  "longitude": 2.888823,
+  "ventes": 149
+ },
+ {
+  "code_commune": "77318",
+  "nom_commune": "Mortcerf",
+  "code_postal": "77163",
+  "latitude": 48.789017,
+  "longitude": 2.916324,
+  "ventes": 45
+ },
+ {
+  "code_commune": "77319",
+  "nom_commune": "Mortery",
+  "code_postal": "77160",
+  "latitude": 48.598916,
+  "longitude": 3.260091,
+  "ventes": 3
+ },
+ {
+  "code_commune": "77320",
+  "nom_commune": "Mouroux",
+  "code_postal": "77120",
+  "latitude": 48.8222705,
+  "longitude": 3.041499,
+  "ventes": 152
+ },
+ {
+  "code_commune": "77321",
+  "nom_commune": "Mousseaux-lès-Bray",
+  "code_postal": "77480",
+  "latitude": 48.412609,
+  "longitude": 3.227642,
+  "ventes": 16
+ },
+ {
+  "code_commune": "77322",
+  "nom_commune": "Moussy-le-Neuf",
+  "code_postal": "77230",
+  "latitude": 49.064699,
+  "longitude": 2.603554,
+  "ventes": 84
+ },
+ {
+  "code_commune": "77323",
+  "nom_commune": "Moussy-le-Vieux",
+  "code_postal": "77230",
+  "latitude": 49.047294,
+  "longitude": 2.625186,
+  "ventes": 43
+ },
+ {
+  "code_commune": "77325",
+  "nom_commune": "Mouy-sur-Seine",
+  "code_postal": "77480",
+  "latitude": 48.4220415,
+  "longitude": 3.238072,
+  "ventes": 12
+ },
+ {
+  "code_commune": "77290",
+  "nom_commune": "Méry-sur-Marne",
+  "code_postal": "77730",
+  "latitude": 48.977293,
+  "longitude": 3.199703,
+  "ventes": 17
+ },
+ {
+  "code_commune": "77326",
+  "nom_commune": "Nandy",
+  "code_postal": "77176",
+  "latitude": 48.584401,
+  "longitude": 2.5636405,
+  "ventes": 194
+ },
+ {
+  "code_commune": "77327",
+  "nom_commune": "Nangis",
+  "code_postal": "77370",
+  "latitude": 48.5552645,
+  "longitude": 3.013578,
+  "ventes": 230
+ },
+ {
+  "code_commune": "77328",
+  "nom_commune": "Nanteau-sur-Essonne",
+  "code_postal": "77760",
+  "latitude": 48.3168445,
+  "longitude": 2.4210965,
+  "ventes": 8
+ },
+ {
+  "code_commune": "77329",
+  "nom_commune": "Nanteau-sur-Lunain",
+  "code_postal": "77710",
+  "latitude": 48.255378,
+  "longitude": 2.824953,
+  "ventes": 7
+ },
+ {
+  "code_commune": "77330",
+  "nom_commune": "Nanteuil-lès-Meaux",
+  "code_postal": "77100",
+  "latitude": 48.931087,
+  "longitude": 2.891861,
+  "ventes": 187
+ },
+ {
+  "code_commune": "77331",
+  "nom_commune": "Nanteuil-sur-Marne",
+  "code_postal": "77730",
+  "latitude": 48.978357,
+  "longitude": 3.221112,
+  "ventes": 21
+ },
+ {
+  "code_commune": "77332",
+  "nom_commune": "Nantouillet",
+  "code_postal": "77230",
+  "latitude": 49.002075500000004,
+  "longitude": 2.7027010000000002,
+  "ventes": 10
+ },
+ {
+  "code_commune": "77333",
+  "nom_commune": "Nemours",
+  "code_postal": "77140",
+  "latitude": 48.267953,
+  "longitude": 2.6966514999999998,
+  "ventes": 368
+ },
+ {
+  "code_commune": "77336",
+  "nom_commune": "Neufmoutiers-en-Brie",
+  "code_postal": "77610",
+  "latitude": 48.770167,
+  "longitude": 2.831324,
+  "ventes": 47
+ },
+ {
+  "code_commune": "77337",
+  "nom_commune": "Noisiel",
+  "code_postal": "77186",
+  "latitude": 48.846081,
+  "longitude": 2.620512,
+  "ventes": 298
+ },
+ {
+  "code_commune": "77338",
+  "nom_commune": "Noisy-Rudignon",
+  "code_postal": "77940",
+  "latitude": 48.335072,
+  "longitude": 2.929907,
+  "ventes": 15
+ },
+ {
+  "code_commune": "77339",
+  "nom_commune": "Noisy-sur-École",
+  "code_postal": "77123",
+  "latitude": 48.377529,
+  "longitude": 2.496134,
+  "ventes": 51
+ },
+ {
+  "code_commune": "77340",
+  "nom_commune": "Nonville",
+  "code_postal": "77140",
+  "latitude": 48.293093,
+  "longitude": 2.77812,
+  "ventes": 11
+ },
+ {
+  "code_commune": "77341",
+  "nom_commune": "Noyen-sur-Seine",
+  "code_postal": "77114",
+  "latitude": 48.451488999999995,
+  "longitude": 3.35073,
+  "ventes": 12
+ },
+ {
+  "code_commune": "77342",
+  "nom_commune": "Obsonville",
+  "code_postal": "77890",
+  "latitude": 48.216497000000004,
+  "longitude": 2.5612795,
+  "ventes": 4
+ },
+ {
+  "code_commune": "77343",
+  "nom_commune": "Ocquerre",
+  "code_postal": "77440",
+  "latitude": 49.0388385,
+  "longitude": 3.057339,
+  "ventes": 8
+ },
+ {
+  "code_commune": "77344",
+  "nom_commune": "Oissery",
+  "code_postal": "77178",
+  "latitude": 49.070504,
+  "longitude": 2.8190175,
+  "ventes": 36
+ },
+ {
+  "code_commune": "77345",
+  "nom_commune": "Orly-sur-Morin",
+  "code_postal": "77750",
+  "latitude": 48.903568,
+  "longitude": 3.229788,
+  "ventes": 25
+ },
+ {
+  "code_commune": "77348",
+  "nom_commune": "Ormesson",
+  "code_postal": "77167",
+  "latitude": 48.244417999999996,
+  "longitude": 2.652558,
+  "ventes": 4
+ },
+ {
+  "code_commune": "77349",
+  "nom_commune": "Othis",
+  "code_postal": "77280",
+  "latitude": 49.0769365,
+  "longitude": 2.6716094999999997,
+  "ventes": 174
+ },
+ {
+  "code_commune": "77350",
+  "nom_commune": "Ozoir-la-Ferrière",
+  "code_postal": "77330",
+  "latitude": 48.762127,
+  "longitude": 2.676186,
+  "ventes": 593
+ },
+ {
+  "code_commune": "77352",
+  "nom_commune": "Ozouer-le-Voulgis",
+  "code_postal": "77390",
+  "latitude": 48.661248,
+  "longitude": 2.776153,
+  "ventes": 59
+ },
+ {
+  "code_commune": "77353",
+  "nom_commune": "Paley",
+  "code_postal": "77710",
+  "latitude": 48.241026,
+  "longitude": 2.855365,
+  "ventes": 7
+ },
+ {
+  "code_commune": "77354",
+  "nom_commune": "Pamfou",
+  "code_postal": "77830",
+  "latitude": 48.461077,
+  "longitude": 2.8695500000000003,
+  "ventes": 22
+ },
+ {
+  "code_commune": "77355",
+  "nom_commune": "Paroy",
+  "code_postal": "77520",
+  "latitude": 48.478735,
+  "longitude": 3.200194,
+  "ventes": 3
+ },
+ {
+  "code_commune": "77358",
+  "nom_commune": "Penchard",
+  "code_postal": "77124",
+  "latitude": 48.987146499999994,
+  "longitude": 2.8587100000000003,
+  "ventes": 26
+ },
+ {
+  "code_commune": "77359",
+  "nom_commune": "Perthes",
+  "code_postal": "77930",
+  "latitude": 48.478208,
+  "longitude": 2.552246,
+  "ventes": 41
+ },
+ {
+  "code_commune": "77361",
+  "nom_commune": "Pierre-Levée",
+  "code_postal": "77580",
+  "latitude": 48.89884,
+  "longitude": 3.038101,
+  "ventes": 13
+ },
+ {
+  "code_commune": "77368",
+  "nom_commune": "Poigny",
+  "code_postal": "77160",
+  "latitude": 48.540054,
+  "longitude": 3.283139,
+  "ventes": 11
+ },
+ {
+  "code_commune": "77369",
+  "nom_commune": "Poincy",
+  "code_postal": "77470",
+  "latitude": 48.968995500000005,
+  "longitude": 2.935478,
+  "ventes": 6
+ },
+ {
+  "code_commune": "77370",
+  "nom_commune": "Poligny",
+  "code_postal": "77167",
+  "latitude": 48.224736,
+  "longitude": 2.745707,
+  "ventes": 23
+ },
+ {
+  "code_commune": "77371",
+  "nom_commune": "Pommeuse",
+  "code_postal": "77515",
+  "latitude": 48.8154175,
+  "longitude": 2.9947470000000003,
+  "ventes": 82
+ },
+ {
+  "code_commune": "77372",
+  "nom_commune": "Pomponne",
+  "code_postal": "77400",
+  "latitude": 48.881333,
+  "longitude": 2.696641,
+  "ventes": 106
+ },
+ {
+  "code_commune": "77373",
+  "nom_commune": "Pontault-Combault",
+  "code_postal": "77340",
+  "latitude": 48.793784,
+  "longitude": 2.607472,
+  "ventes": 1076
+ },
+ {
+  "code_commune": "77374",
+  "nom_commune": "Pontcarré",
+  "code_postal": "77135",
+  "latitude": 48.7968745,
+  "longitude": 2.7045655,
+  "ventes": 96
+ },
+ {
+  "code_commune": "77377",
+  "nom_commune": "Presles-en-Brie",
+  "code_postal": "77220",
+  "latitude": 48.714315,
+  "longitude": 2.740085,
+  "ventes": 58
+ },
+ {
+  "code_commune": "77378",
+  "nom_commune": "Pringy",
+  "code_postal": "77310",
+  "latitude": 48.52166,
+  "longitude": 2.552878,
+  "ventes": 111
+ },
+ {
+  "code_commune": "77379",
+  "nom_commune": "Provins",
+  "code_postal": "77160",
+  "latitude": 48.558848,
+  "longitude": 3.301748,
+  "ventes": 364
+ },
+ {
+  "code_commune": "77376",
+  "nom_commune": "Précy-sur-Marne",
+  "code_postal": "77410",
+  "latitude": 48.9301615,
+  "longitude": 2.774592,
+  "ventes": 16
+ },
+ {
+  "code_commune": "77380",
+  "nom_commune": "Puisieux",
+  "code_postal": "77139",
+  "latitude": 49.065422,
+  "longitude": 2.9172155,
+  "ventes": 6
+ },
+ {
+  "code_commune": "77357",
+  "nom_commune": "Pécy",
+  "code_postal": "77970",
+  "latitude": 48.653702,
+  "longitude": 3.078156,
+  "ventes": 12
+ },
+ {
+  "code_commune": "77360",
+  "nom_commune": "Pézarches",
+  "code_postal": "77131",
+  "latitude": 48.73695,
+  "longitude": 2.994221,
+  "ventes": 10
+ },
+ {
+  "code_commune": "77381",
+  "nom_commune": "Quiers",
+  "code_postal": "77720",
+  "latitude": 48.608081,
+  "longitude": 2.970185,
+  "ventes": 14
+ },
+ {
+  "code_commune": "77382",
+  "nom_commune": "Quincy-Voisins",
+  "code_postal": "77860",
+  "latitude": 48.900185,
+  "longitude": 2.873534,
+  "ventes": 165
+ },
+ {
+  "code_commune": "77383",
+  "nom_commune": "Rampillon",
+  "code_postal": "77370",
+  "latitude": 48.549966,
+  "longitude": 3.065998,
+  "ventes": 15
+ },
+ {
+  "code_commune": "77385",
+  "nom_commune": "Rebais",
+  "code_postal": "77510",
+  "latitude": 48.846587,
+  "longitude": 3.232199,
+  "ventes": 57
+ },
+ {
+  "code_commune": "77386",
+  "nom_commune": "Recloses",
+  "code_postal": "77760",
+  "latitude": 48.346535,
+  "longitude": 2.640994,
+  "ventes": 25
+ },
+ {
+  "code_commune": "77387",
+  "nom_commune": "Remauville",
+  "code_postal": "77710",
+  "latitude": 48.213734,
+  "longitude": 2.823692,
+  "ventes": 13
+ },
+ {
+  "code_commune": "77388",
+  "nom_commune": "Reuil-en-Brie",
+  "code_postal": "77260",
+  "latitude": 48.959898,
+  "longitude": 3.146097,
+  "ventes": 18
+ },
+ {
+  "code_commune": "77390",
+  "nom_commune": "Roissy-en-Brie",
+  "code_postal": "77680",
+  "latitude": 48.79343,
+  "longitude": 2.653123,
+  "ventes": 600
+ },
+ {
+  "code_commune": "77391",
+  "nom_commune": "Rouilly",
+  "code_postal": "77160",
+  "latitude": 48.583054,
+  "longitude": 3.285273,
+  "ventes": 10
+ },
+ {
+  "code_commune": "77392",
+  "nom_commune": "Rouvres",
+  "code_postal": "77230",
+  "latitude": 49.060752,
+  "longitude": 2.71557,
+  "ventes": 25
+ },
+ {
+  "code_commune": "77393",
+  "nom_commune": "Rozay-en-Brie",
+  "code_postal": "77540",
+  "latitude": 48.6831095,
+  "longitude": 2.9618575,
+  "ventes": 68
+ },
+ {
+  "code_commune": "77394",
+  "nom_commune": "Rubelles",
+  "code_postal": "77950",
+  "latitude": 48.556996,
+  "longitude": 2.678413,
+  "ventes": 45
+ },
+ {
+  "code_commune": "77395",
+  "nom_commune": "Rumont",
+  "code_postal": "77760",
+  "latitude": 48.264738,
+  "longitude": 2.497063,
+  "ventes": 7
+ },
+ {
+  "code_commune": "77384",
+  "nom_commune": "Réau",
+  "code_postal": "77550",
+  "latitude": 48.59872,
+  "longitude": 2.595613,
+  "ventes": 53
+ },
+ {
+  "code_commune": "77398",
+  "nom_commune": "Sablonnières",
+  "code_postal": "77510",
+  "latitude": 48.875809,
+  "longitude": 3.296271,
+  "ventes": 20
+ },
+ {
+  "code_commune": "77400",
+  "nom_commune": "Saint-Augustin",
+  "code_postal": "77515",
+  "latitude": 48.782768,
+  "longitude": 3.0260935,
+  "ventes": 42
+ },
+ {
+  "code_commune": "77402",
+  "nom_commune": "Saint-Barthélemy",
+  "code_postal": "77320",
+  "latitude": 48.816404,
+  "longitude": 3.359256,
+  "ventes": 3
+ },
+ {
+  "code_commune": "77403",
+  "nom_commune": "Saint-Brice",
+  "code_postal": "77160",
+  "latitude": 48.567694,
+  "longitude": 3.3239885,
+  "ventes": 18
+ },
+ {
+  "code_commune": "77405",
+  "nom_commune": "Saint-Cyr-sur-Morin",
+  "code_postal": "77750",
+  "latitude": 48.914867,
+  "longitude": 3.180031,
+  "ventes": 43
+ },
+ {
+  "code_commune": "77406",
+  "nom_commune": "Saint-Denis-lès-Rebais",
+  "code_postal": "77510",
+  "latitude": 48.841141,
+  "longitude": 3.202362,
+  "ventes": 11
+ },
+ {
+  "code_commune": "77407",
+  "nom_commune": "Saint-Fargeau-Ponthierry",
+  "code_postal": "77310",
+  "latitude": 48.53184,
+  "longitude": 2.540295,
+  "ventes": 497
+ },
+ {
+  "code_commune": "77408",
+  "nom_commune": "Saint-Fiacre",
+  "code_postal": "77470",
+  "latitude": 48.9220185,
+  "longitude": 2.953558,
+  "ventes": 10
+ },
+ {
+  "code_commune": "77409",
+  "nom_commune": "Saint-Germain-Laval",
+  "code_postal": "77130",
+  "latitude": 48.4012055,
+  "longitude": 2.9864569999999997,
+  "ventes": 52
+ },
+ {
+  "code_commune": "77410",
+  "nom_commune": "Saint-Germain-Laxis",
+  "code_postal": "77950",
+  "latitude": 48.581908,
+  "longitude": 2.713067,
+  "ventes": 17
+ },
+ {
+  "code_commune": "77411",
+  "nom_commune": "Saint-Germain-sous-Doue",
+  "code_postal": "77169",
+  "latitude": 48.850785,
+  "longitude": 3.145072,
+  "ventes": 11
+ },
+ {
+  "code_commune": "77413",
+  "nom_commune": "Saint-Germain-sur-Morin",
+  "code_postal": "77860",
+  "latitude": 48.882136,
+  "longitude": 2.848413,
+  "ventes": 131
+ },
+ {
+  "code_commune": "77412",
+  "nom_commune": "Saint-Germain-sur-École",
+  "code_postal": "77930",
+  "latitude": 48.475448,
+  "longitude": 2.506762,
+  "ventes": 11
+ },
+ {
+  "code_commune": "77414",
+  "nom_commune": "Saint-Hilliers",
+  "code_postal": "77160",
+  "latitude": 48.620467,
+  "longitude": 3.255266,
+  "ventes": 15
+ },
+ {
+  "code_commune": "77415",
+  "nom_commune": "Saint-Jean-les-Deux-Jumeaux",
+  "code_postal": "77660",
+  "latitude": 48.951649,
+  "longitude": 3.015873,
+  "ventes": 35
+ },
+ {
+  "code_commune": "77416",
+  "nom_commune": "Saint-Just-en-Brie",
+  "code_postal": "77370",
+  "latitude": 48.611506,
+  "longitude": 3.116597,
+  "ventes": 5
+ },
+ {
+  "code_commune": "77418",
+  "nom_commune": "Saint-Loup-de-Naud",
+  "code_postal": "77650",
+  "latitude": 48.535253,
+  "longitude": 3.226374,
+  "ventes": 23
+ },
+ {
+  "code_commune": "77417",
+  "nom_commune": "Saint-Léger",
+  "code_postal": "77510",
+  "latitude": 48.852734,
+  "longitude": 3.276471,
+  "ventes": 5
+ },
+ {
+  "code_commune": "77419",
+  "nom_commune": "Saint-Mammès",
+  "code_postal": "77670",
+  "latitude": 48.387616,
+  "longitude": 2.8127744999999997,
+  "ventes": 120
+ },
+ {
+  "code_commune": "77420",
+  "nom_commune": "Saint-Mard",
+  "code_postal": "77230",
+  "latitude": 49.038657,
+  "longitude": 2.696323,
+  "ventes": 109
+ },
+ {
+  "code_commune": "77421",
+  "nom_commune": "Saint-Mars-Vieux-Maisons",
+  "code_postal": "77320",
+  "latitude": 48.731474500000004,
+  "longitude": 3.334052,
+  "ventes": 6
+ },
+ {
+  "code_commune": "77423",
+  "nom_commune": "Saint-Martin-des-Champs",
+  "code_postal": "77320",
+  "latitude": 48.778687000000005,
+  "longitude": 3.33557,
+  "ventes": 12
+ },
+ {
+  "code_commune": "77424",
+  "nom_commune": "Saint-Martin-du-Boschet",
+  "code_postal": "77320",
+  "latitude": 48.73563,
+  "longitude": 3.430547,
+  "ventes": 5
+ },
+ {
+  "code_commune": "77425",
+  "nom_commune": "Saint-Martin-en-Bière",
+  "code_postal": "77630",
+  "latitude": 48.435734499999995,
+  "longitude": 2.568997,
+  "ventes": 8
+ },
+ {
+  "code_commune": "77427",
+  "nom_commune": "Saint-Mesmes",
+  "code_postal": "77410",
+  "latitude": 48.986497,
+  "longitude": 2.702202,
+  "ventes": 7
+ },
+ {
+  "code_commune": "77426",
+  "nom_commune": "Saint-Méry",
+  "code_postal": "77720",
+  "latitude": 48.577627,
+  "longitude": 2.8261105,
+  "ventes": 14
+ },
+ {
+  "code_commune": "77428",
+  "nom_commune": "Saint-Ouen-en-Brie",
+  "code_postal": "77720",
+  "latitude": 48.557234,
+  "longitude": 2.919403,
+  "ventes": 19
+ },
+ {
+  "code_commune": "77429",
+  "nom_commune": "Saint-Ouen-sur-Morin",
+  "code_postal": "77750",
+  "latitude": 48.902772,
+  "longitude": 3.2027085,
+  "ventes": 10
+ },
+ {
+  "code_commune": "77430",
+  "nom_commune": "Saint-Pathus",
+  "code_postal": "77178",
+  "latitude": 49.074705,
+  "longitude": 2.79018,
+  "ventes": 138
+ },
+ {
+  "code_commune": "77431",
+  "nom_commune": "Saint-Pierre-lès-Nemours",
+  "code_postal": "77140",
+  "latitude": 48.269053,
+  "longitude": 2.679836,
+  "ventes": 143
+ },
+ {
+  "code_commune": "77432",
+  "nom_commune": "Saint-Rémy-la-Vanne",
+  "code_postal": "77320",
+  "latitude": 48.804268,
+  "longitude": 3.236513,
+  "ventes": 17
+ },
+ {
+  "code_commune": "77434",
+  "nom_commune": "Saint-Sauveur-lès-Bray",
+  "code_postal": "77480",
+  "latitude": 48.426886499999995,
+  "longitude": 3.2155275,
+  "ventes": 20
+ },
+ {
+  "code_commune": "77435",
+  "nom_commune": "Saint-Sauveur-sur-École",
+  "code_postal": "77930",
+  "latitude": 48.501678,
+  "longitude": 2.537888,
+  "ventes": 25
+ },
+ {
+  "code_commune": "77436",
+  "nom_commune": "Saint-Siméon",
+  "code_postal": "77169",
+  "latitude": 48.798444,
+  "longitude": 3.2051175,
+  "ventes": 16
+ },
+ {
+  "code_commune": "77437",
+  "nom_commune": "Saint-Soupplets",
+  "code_postal": "77165",
+  "latitude": 49.038109,
+  "longitude": 2.806838,
+  "ventes": 107
+ },
+ {
+  "code_commune": "77438",
+  "nom_commune": "Saint-Thibault-des-Vignes",
+  "code_postal": "77400",
+  "latitude": 48.858667,
+  "longitude": 2.676003,
+  "ventes": 153
+ },
+ {
+  "code_commune": "77401",
+  "nom_commune": "Sainte-Aulde",
+  "code_postal": "77260",
+  "latitude": 48.9949555,
+  "longitude": 3.1755674999999997,
+  "ventes": 24
+ },
+ {
+  "code_commune": "77404",
+  "nom_commune": "Sainte-Colombe",
+  "code_postal": "77650",
+  "latitude": 48.528243,
+  "longitude": 3.256992,
+  "ventes": 39
+ },
+ {
+  "code_commune": "77439",
+  "nom_commune": "Salins",
+  "code_postal": "77148",
+  "latitude": 48.421589999999995,
+  "longitude": 3.0212005,
+  "ventes": 24
+ },
+ {
+  "code_commune": "77440",
+  "nom_commune": "Sammeron",
+  "code_postal": "77260",
+  "latitude": 48.947405,
+  "longitude": 3.0838010000000002,
+  "ventes": 30
+ },
+ {
+  "code_commune": "77441",
+  "nom_commune": "Samois-sur-Seine",
+  "code_postal": "77920",
+  "latitude": 48.451664,
+  "longitude": 2.750291,
+  "ventes": 83
+ },
+ {
+  "code_commune": "77442",
+  "nom_commune": "Samoreau",
+  "code_postal": "77210",
+  "latitude": 48.423398,
+  "longitude": 2.756701,
+  "ventes": 39
+ },
+ {
+  "code_commune": "77443",
+  "nom_commune": "Sancy",
+  "code_postal": "77580",
+  "latitude": 48.886366,
+  "longitude": 2.958946,
+  "ventes": 9
+ },
+ {
+  "code_commune": "77444",
+  "nom_commune": "Sancy-lès-Provins",
+  "code_postal": "77320",
+  "latitude": 48.6969845,
+  "longitude": 3.394022,
+  "ventes": 6
+ },
+ {
+  "code_commune": "77445",
+  "nom_commune": "Savigny-le-Temple",
+  "code_postal": "77176",
+  "latitude": 48.599089,
+  "longitude": 2.572886,
+  "ventes": 740
+ },
+ {
+  "code_commune": "77446",
+  "nom_commune": "Savins",
+  "code_postal": "77650",
+  "latitude": 48.511318,
+  "longitude": 3.198918,
+  "ventes": 19
+ },
+ {
+  "code_commune": "77397",
+  "nom_commune": "Saâcy-sur-Marne",
+  "code_postal": "77730",
+  "latitude": 48.961653,
+  "longitude": 3.21096,
+  "ventes": 42
+ },
+ {
+  "code_commune": "77447",
+  "nom_commune": "Seine-Port",
+  "code_postal": "77240",
+  "latitude": 48.556231,
+  "longitude": 2.550747,
+  "ventes": 39
+ },
+ {
+  "code_commune": "77448",
+  "nom_commune": "Sept-Sorts",
+  "code_postal": "77260",
+  "latitude": 48.9417105,
+  "longitude": 3.103335,
+  "ventes": 12
+ },
+ {
+  "code_commune": "77449",
+  "nom_commune": "Serris",
+  "code_postal": "77700",
+  "latitude": 48.85403,
+  "longitude": 2.786767,
+  "ventes": 325
+ },
+ {
+  "code_commune": "77450",
+  "nom_commune": "Servon",
+  "code_postal": "77170",
+  "latitude": 48.7158765,
+  "longitude": 2.584675,
+  "ventes": 94
+ },
+ {
+  "code_commune": "77451",
+  "nom_commune": "Signy-Signets",
+  "code_postal": "77640",
+  "latitude": 48.926970499999996,
+  "longitude": 3.066898,
+  "ventes": 8
+ },
+ {
+  "code_commune": "77452",
+  "nom_commune": "Sigy",
+  "code_postal": "77520",
+  "latitude": 48.47771,
+  "longitude": 3.165467,
+  "ventes": 1
+ },
+ {
+  "code_commune": "77453",
+  "nom_commune": "Sivry-Courtry",
+  "code_postal": "77115",
+  "latitude": 48.527566,
+  "longitude": 2.7536625,
+  "ventes": 38
+ },
+ {
+  "code_commune": "77454",
+  "nom_commune": "Sognolles-en-Montois",
+  "code_postal": "77520",
+  "latitude": 48.511125,
+  "longitude": 3.167206,
+  "ventes": 19
+ },
+ {
+  "code_commune": "77455",
+  "nom_commune": "Soignolles-en-Brie",
+  "code_postal": "77111",
+  "latitude": 48.65344,
+  "longitude": 2.698597,
+  "ventes": 53
+ },
+ {
+  "code_commune": "77456",
+  "nom_commune": "Soisy-Bouy",
+  "code_postal": "77650",
+  "latitude": 48.511030000000005,
+  "longitude": 3.2943949999999997,
+  "ventes": 20
+ },
+ {
+  "code_commune": "77457",
+  "nom_commune": "Solers",
+  "code_postal": "77111",
+  "latitude": 48.656894,
+  "longitude": 2.71437,
+  "ventes": 43
+ },
+ {
+  "code_commune": "77458",
+  "nom_commune": "Souppes-sur-Loing",
+  "code_postal": "77460",
+  "latitude": 48.185308,
+  "longitude": 2.737735,
+  "ventes": 115
+ },
+ {
+  "code_commune": "77459",
+  "nom_commune": "Sourdun",
+  "code_postal": "77171",
+  "latitude": 48.536961,
+  "longitude": 3.354528,
+  "ventes": 41
+ },
+ {
+  "code_commune": "77460",
+  "nom_commune": "Tancrou",
+  "code_postal": "77440",
+  "latitude": 49.000220999999996,
+  "longitude": 3.088604,
+  "ventes": 8
+ },
+ {
+  "code_commune": "77462",
+  "nom_commune": "Thieux",
+  "code_postal": "77230",
+  "latitude": 49.011182,
+  "longitude": 2.668373,
+  "ventes": 15
+ },
+ {
+  "code_commune": "77463",
+  "nom_commune": "Thomery",
+  "code_postal": "77810",
+  "latitude": 48.4078385,
+  "longitude": 2.784891,
+  "ventes": 100
+ },
+ {
+  "code_commune": "77464",
+  "nom_commune": "Thorigny-sur-Marne",
+  "code_postal": "77400",
+  "latitude": 48.885158,
+  "longitude": 2.709672,
+  "ventes": 312
+ },
+ {
+  "code_commune": "77465",
+  "nom_commune": "Thoury-Férottes",
+  "code_postal": "77940",
+  "latitude": 48.292286,
+  "longitude": 2.9438,
+  "ventes": 23
+ },
+ {
+  "code_commune": "77461",
+  "nom_commune": "Thénisy",
+  "code_postal": "77520",
+  "latitude": 48.490525,
+  "longitude": 3.175151,
+  "ventes": 9
+ },
+ {
+  "code_commune": "77466",
+  "nom_commune": "Tigeaux",
+  "code_postal": "77163",
+  "latitude": 48.829436,
+  "longitude": 2.9006415,
+  "ventes": 8
+ },
+ {
+  "code_commune": "77468",
+  "nom_commune": "Torcy",
+  "code_postal": "77200",
+  "latitude": 48.84963,
+  "longitude": 2.649644,
+  "ventes": 613
+ },
+ {
+  "code_commune": "77469",
+  "nom_commune": "Touquin",
+  "code_postal": "77131",
+  "latitude": 48.734638,
+  "longitude": 3.011202,
+  "ventes": 29
+ },
+ {
+  "code_commune": "77470",
+  "nom_commune": "Tournan-en-Brie",
+  "code_postal": "77220",
+  "latitude": 48.741189,
+  "longitude": 2.763896,
+  "ventes": 208
+ },
+ {
+  "code_commune": "77471",
+  "nom_commune": "Tousson",
+  "code_postal": "77123",
+  "latitude": 48.3465405,
+  "longitude": 2.455748,
+  "ventes": 14
+ },
+ {
+  "code_commune": "77473",
+  "nom_commune": "Treuzy-Levelay",
+  "code_postal": "77710",
+  "latitude": 48.272938,
+  "longitude": 2.810504,
+  "ventes": 10
+ },
+ {
+  "code_commune": "77474",
+  "nom_commune": "Trilbardou",
+  "code_postal": "77450",
+  "latitude": 48.942949,
+  "longitude": 2.805313,
+  "ventes": 27
+ },
+ {
+  "code_commune": "77475",
+  "nom_commune": "Trilport",
+  "code_postal": "77470",
+  "latitude": 48.956774,
+  "longitude": 2.949135,
+  "ventes": 174
+ },
+ {
+  "code_commune": "77476",
+  "nom_commune": "Trocy-en-Multien",
+  "code_postal": "77440",
+  "latitude": 49.0425195,
+  "longitude": 2.9637900000000004,
+  "ventes": 6
+ },
+ {
+  "code_commune": "77477",
+  "nom_commune": "Ury",
+  "code_postal": "77760",
+  "latitude": 48.343336,
+  "longitude": 2.601806,
+  "ventes": 23
+ },
+ {
+  "code_commune": "77478",
+  "nom_commune": "Ussy-sur-Marne",
+  "code_postal": "77260",
+  "latitude": 48.954968,
+  "longitude": 3.073044,
+  "ventes": 22
+ },
+ {
+  "code_commune": "77479",
+  "nom_commune": "Vaires-sur-Marne",
+  "code_postal": "77360",
+  "latitude": 48.8728665,
+  "longitude": 2.636079,
+  "ventes": 334
+ },
+ {
+  "code_commune": "77480",
+  "nom_commune": "Valence-en-Brie",
+  "code_postal": "77830",
+  "latitude": 48.44435,
+  "longitude": 2.888876,
+  "ventes": 25
+ },
+ {
+  "code_commune": "77481",
+  "nom_commune": "Vanvillé",
+  "code_postal": "77370",
+  "latitude": 48.552151,
+  "longitude": 3.112275,
+  "ventes": 3
+ },
+ {
+  "code_commune": "77482",
+  "nom_commune": "Varennes-sur-Seine",
+  "code_postal": "77130",
+  "latitude": 48.374021,
+  "longitude": 2.942728,
+  "ventes": 68
+ },
+ {
+  "code_commune": "77483",
+  "nom_commune": "Varreddes",
+  "code_postal": "77910",
+  "latitude": 49.002536,
+  "longitude": 2.929339,
+  "ventes": 61
+ },
+ {
+  "code_commune": "77484",
+  "nom_commune": "Vaucourtois",
+  "code_postal": "77580",
+  "latitude": 48.895351000000005,
+  "longitude": 2.9516555,
+  "ventes": 4
+ },
+ {
+  "code_commune": "77486",
+  "nom_commune": "Vaudoy-en-Brie",
+  "code_postal": "77141",
+  "latitude": 48.688488,
+  "longitude": 3.080125,
+  "ventes": 19
+ },
+ {
+  "code_commune": "77487",
+  "nom_commune": "Vaux-le-Pénil",
+  "code_postal": "77000",
+  "latitude": 48.528864999999996,
+  "longitude": 2.679068,
+  "ventes": 336
+ },
+ {
+  "code_commune": "77489",
+  "nom_commune": "Vaux-sur-Lunain",
+  "code_postal": "77710",
+  "latitude": 48.228033999999994,
+  "longitude": 2.9343614999999996,
+  "ventes": 4
+ },
+ {
+  "code_commune": "77490",
+  "nom_commune": "Vendrest",
+  "code_postal": "77440",
+  "latitude": 49.045645,
+  "longitude": 3.09488,
+  "ventes": 23
+ },
+ {
+  "code_commune": "77492",
+  "nom_commune": "Verdelot",
+  "code_postal": "77510",
+  "latitude": 48.875886,
+  "longitude": 3.362571,
+  "ventes": 15
+ },
+ {
+  "code_commune": "77493",
+  "nom_commune": "Verneuil-l'Étang",
+  "code_postal": "77390",
+  "latitude": 48.644209,
+  "longitude": 2.83124,
+  "ventes": 63
+ },
+ {
+  "code_commune": "77494",
+  "nom_commune": "Vernou-la-Celle-sur-Seine",
+  "code_postal": "77670",
+  "latitude": 48.392314,
+  "longitude": 2.845744,
+  "ventes": 66
+ },
+ {
+  "code_commune": "77495",
+  "nom_commune": "Vert-Saint-Denis",
+  "code_postal": "77240",
+  "latitude": 48.566266999999996,
+  "longitude": 2.6181799999999997,
+  "ventes": 250
+ },
+ {
+  "code_commune": "77496",
+  "nom_commune": "Vieux-Champagne",
+  "code_postal": "77370",
+  "latitude": 48.5793915,
+  "longitude": 3.13845,
+  "ventes": 2
+ },
+ {
+  "code_commune": "77498",
+  "nom_commune": "Vignely",
+  "code_postal": "77450",
+  "latitude": 48.92988,
+  "longitude": 2.808803,
+  "ventes": 9
+ },
+ {
+  "code_commune": "77516",
+  "nom_commune": "Ville-Saint-Jacques",
+  "code_postal": "77130",
+  "latitude": 48.343704,
+  "longitude": 2.898962,
+  "ventes": 23
+ },
+ {
+  "code_commune": "77500",
+  "nom_commune": "Villebéon",
+  "code_postal": "77710",
+  "latitude": 48.204038,
+  "longitude": 2.9121405,
+  "ventes": 12
+ },
+ {
+  "code_commune": "77501",
+  "nom_commune": "Villecerf",
+  "code_postal": "77250",
+  "latitude": 48.327075,
+  "longitude": 2.847072,
+  "ventes": 29
+ },
+ {
+  "code_commune": "77505",
+  "nom_commune": "Villemareuil",
+  "code_postal": "77470",
+  "latitude": 48.921476,
+  "longitude": 2.9699225,
+  "ventes": 10
+ },
+ {
+  "code_commune": "77504",
+  "nom_commune": "Villemaréchal",
+  "code_postal": "77710",
+  "latitude": 48.2674685,
+  "longitude": 2.868641,
+  "ventes": 22
+ },
+ {
+  "code_commune": "77506",
+  "nom_commune": "Villemer",
+  "code_postal": "77250",
+  "latitude": 48.304049,
+  "longitude": 2.8179285,
+  "ventes": 10
+ },
+ {
+  "code_commune": "77507",
+  "nom_commune": "Villenauxe-la-Petite",
+  "code_postal": "77480",
+  "latitude": 48.409692,
+  "longitude": 3.308723,
+  "ventes": 13
+ },
+ {
+  "code_commune": "77510",
+  "nom_commune": "Villeneuve-Saint-Denis",
+  "code_postal": "77174",
+  "latitude": 48.81247,
+  "longitude": 2.79327,
+  "ventes": 35
+ },
+ {
+  "code_commune": "77508",
+  "nom_commune": "Villeneuve-le-Comte",
+  "code_postal": "77174",
+  "latitude": 48.814011,
+  "longitude": 2.830319,
+  "ventes": 49
+ },
+ {
+  "code_commune": "77509",
+  "nom_commune": "Villeneuve-les-Bordes",
+  "code_postal": "77154",
+  "latitude": 48.488292,
+  "longitude": 3.0428145,
+  "ventes": 16
+ },
+ {
+  "code_commune": "77511",
+  "nom_commune": "Villeneuve-sous-Dammartin",
+  "code_postal": "77230",
+  "latitude": 49.03435,
+  "longitude": 2.640421,
+  "ventes": 23
+ },
+ {
+  "code_commune": "77512",
+  "nom_commune": "Villeneuve-sur-Bellot",
+  "code_postal": "77510",
+  "latitude": 48.86254,
+  "longitude": 3.341035,
+  "ventes": 35
+ },
+ {
+  "code_commune": "77513",
+  "nom_commune": "Villenoy",
+  "code_postal": "77124",
+  "latitude": 48.949223,
+  "longitude": 2.865316,
+  "ventes": 169
+ },
+ {
+  "code_commune": "77514",
+  "nom_commune": "Villeparisis",
+  "code_postal": "77270",
+  "latitude": 48.9456325,
+  "longitude": 2.610748,
+  "ventes": 842
+ },
+ {
+  "code_commune": "77515",
+  "nom_commune": "Villeroy",
+  "code_postal": "77410",
+  "latitude": 48.982752500000004,
+  "longitude": 2.7813605,
+  "ventes": 20
+ },
+ {
+  "code_commune": "77517",
+  "nom_commune": "Villevaudé",
+  "code_postal": "77410",
+  "latitude": 48.909041,
+  "longitude": 2.667401,
+  "ventes": 42
+ },
+ {
+  "code_commune": "77519",
+  "nom_commune": "Villiers-Saint-Georges",
+  "code_postal": "77560",
+  "latitude": 48.649107,
+  "longitude": 3.40722,
+  "ventes": 31
+ },
+ {
+  "code_commune": "77518",
+  "nom_commune": "Villiers-en-Bière",
+  "code_postal": "77190",
+  "latitude": 48.49345,
+  "longitude": 2.600356,
+  "ventes": 1
+ },
+ {
+  "code_commune": "77520",
+  "nom_commune": "Villiers-sous-Grez",
+  "code_postal": "77760",
+  "latitude": 48.318493000000004,
+  "longitude": 2.6488775,
+  "ventes": 16
+ },
+ {
+  "code_commune": "77521",
+  "nom_commune": "Villiers-sur-Morin",
+  "code_postal": "77580",
+  "latitude": 48.860223,
+  "longitude": 2.878462,
+  "ventes": 53
+ },
+ {
+  "code_commune": "77522",
+  "nom_commune": "Villiers-sur-Seine",
+  "code_postal": "77114",
+  "latitude": 48.454811,
+  "longitude": 3.37706,
+  "ventes": 7
+ },
+ {
+  "code_commune": "77523",
+  "nom_commune": "Villuis",
+  "code_postal": "77480",
+  "latitude": 48.410428,
+  "longitude": 3.359471,
+  "ventes": 7
+ },
+ {
+  "code_commune": "77524",
+  "nom_commune": "Vimpelles",
+  "code_postal": "77520",
+  "latitude": 48.440927,
+  "longitude": 3.163972,
+  "ventes": 11
+ },
+ {
+  "code_commune": "77525",
+  "nom_commune": "Vinantes",
+  "code_postal": "77230",
+  "latitude": 49.0098475,
+  "longitude": 2.7352525,
+  "ventes": 10
+ },
+ {
+  "code_commune": "77526",
+  "nom_commune": "Vincy-Manœuvre",
+  "code_postal": "77139",
+  "latitude": 49.0794975,
+  "longitude": 2.9639835,
+  "ventes": 10
+ },
+ {
+  "code_commune": "77527",
+  "nom_commune": "Voinsles",
+  "code_postal": "77540",
+  "latitude": 48.691197,
+  "longitude": 3.005013,
+  "ventes": 9
+ },
+ {
+  "code_commune": "77528",
+  "nom_commune": "Voisenon",
+  "code_postal": "77950",
+  "latitude": 48.571357500000005,
+  "longitude": 2.6635625,
+  "ventes": 24
+ },
+ {
+  "code_commune": "77529",
+  "nom_commune": "Voulangis",
+  "code_postal": "77580",
+  "latitude": 48.850868,
+  "longitude": 2.896533,
+  "ventes": 33
+ },
+ {
+  "code_commune": "77530",
+  "nom_commune": "Voulton",
+  "code_postal": "77560",
+  "latitude": 48.61768,
+  "longitude": 3.333176,
+  "ventes": 6
+ },
+ {
+  "code_commune": "77531",
+  "nom_commune": "Voulx",
+  "code_postal": "77940",
+  "latitude": 48.2813055,
+  "longitude": 2.968736,
+  "ventes": 54
+ },
+ {
+  "code_commune": "77532",
+  "nom_commune": "Vulaines-lès-Provins",
+  "code_postal": "77160",
+  "latitude": 48.560491999999996,
+  "longitude": 3.2190374999999998,
+  "ventes": 2
+ },
+ {
+  "code_commune": "77533",
+  "nom_commune": "Vulaines-sur-Seine",
+  "code_postal": "77870",
+  "latitude": 48.433561999999995,
+  "longitude": 2.7588995,
+  "ventes": 58
+ },
+ {
+  "code_commune": "77534",
+  "nom_commune": "Yèbles",
+  "code_postal": "77390",
+  "latitude": 48.636973,
+  "longitude": 2.771433,
+  "ventes": 25
+ },
+ {
+  "code_commune": "77164",
+  "nom_commune": "Échouboulains",
+  "code_postal": "77830",
+  "latitude": 48.464789,
+  "longitude": 2.9447,
+  "ventes": 11
+ },
+ {
+  "code_commune": "77167",
+  "nom_commune": "Égligny",
+  "code_postal": "77126",
+  "latitude": 48.4277325,
+  "longitude": 3.1202565,
+  "ventes": 10
+ },
+ {
+  "code_commune": "77168",
+  "nom_commune": "Égreville",
+  "code_postal": "77620",
+  "latitude": 48.176109,
+  "longitude": 2.873025,
+  "ventes": 63
+ },
+ {
+  "code_commune": "77169",
+  "nom_commune": "Émerainville",
+  "code_postal": "77184",
+  "latitude": 48.812591,
+  "longitude": 2.618042,
+  "ventes": 188
+ },
+ {
+  "code_commune": "77173",
+  "nom_commune": "Étrépilly",
+  "code_postal": "77139",
+  "latitude": 49.0359665,
+  "longitude": 2.930082,
+  "ventes": 28
+ },
+ {
+  "code_commune": "77175",
+  "nom_commune": "Évry-Grégy-sur-Yerre",
+  "code_postal": "77166",
+  "latitude": 48.654729,
+  "longitude": 2.632648,
+  "ventes": 76
+ }
+]

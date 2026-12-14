@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-14T15:40:42+00:00",
+  "nouveaux_lots": [
+    {
+      "fichier": "dvf_77_2022.csv.gz",
+      "lignes": 84870,
+      "part_hors_zone": 0.0,
+      "part_coords_manquantes": 0.0177,
+      "periode": [
+        "2022-01-03",
+        "2022-12-31"
+      ],
+      "part_valeur_manquante": 0.003,
+      "lignes_maison_appartement": 28965,
+      "valeur_mediane": 258701.0
+    },
+    {
+      "fichier": "dvf_77_2023.csv.gz",
+      "lignes": 67302,
+      "part_hors_zone": 0.0,
+      "part_coords_manquantes": 0.0149,
+      "periode": [
+        "2023-01-02",
+        "2023-12-30"
+      ],
+      "part_valeur_manquante": 0.003,
+      "lignes_maison_appartement": 22042,
+      "valeur_mediane": 259000.0
+    },
+    {
+      "fichier": "dvf_77_2024.csv.gz",
+      "lignes": 63421,
+      "part_hors_zone": 0.0,
+      "part_coords_manquantes": 0.0114,
+      "periode": [
+        "2024-01-02",
+        "2024-12-31"
+      ],
+      "part_valeur_manquante": 0.0158,
+      "lignes_maison_appartement": 20151,
+      "valeur_mediane": 255890.0
+    }
+  ],
+  "nettoyage": {
+    "ventes_initiales": 41406,
+    "sans_coordonnees": 352,
+    "sans_surface_ou_prix": 9,
+    "prix_hors_bornes": 91,
+    "surface_hors_bornes": 5,
+    "prix_m2_hors_bornes": 135,
+    "ventes_finales": 40814,
+    "fichiers": [
+      "dvf_77_2022.csv.gz",
+      "dvf_77_2023.csv.gz",
+      "dvf_77_2024.csv.gz"
+    ]
+  },
+  "resultats": {
+    "Maison": {
+      "modele_retenu": "random_forest",
+      "validation": {
+        "regression_lineaire": {
+          "RMSE": 223563.0,
+          "MAE": 64686.0,
+          "R2": -1.6977,
+          "erreur_relative_mediane": 0.1582,
+          "part_a_moins_de_15pct": 0.4807,
+          "n": 3597
+        },
+        "random_forest": {
+          "RMSE": 87241.0,
+          "MAE": 54705.0,
+          "R2": 0.5892,
+          "erreur_relative_mediane": 0.1364,
+          "part_a_moins_de_15pct": 0.5396,
+          "n": 3597
+        },
+        "gradient_boosting": {
+          "RMSE": 87221.0,
+          "MAE": 55288.0,
+          "R2": 0.5894,
+          "erreur_relative_mediane": 0.1367,
+          "part_a_moins_de_15pct": 0.531,
+          "n": 3597
+        }
+      },
+      "test": {
+        "RMSE": 83133.0,
+        "MAE": 52422.0,
+        "R2": 0.5989,
+        "erreur_relative_mediane": 0.1377,
+        "part_a_moins_de_15pct": 0.5357,
+        "n": 4497
+      },
+      "n_train": 17985,
+      "n_test": 4497,
+      "debut_test": "2024-05-07"
+    },
+    "Appartement": {
+      "modele_retenu": "random_forest",
+      "validation": {
+        "regression_lineaire": {
+          "RMSE": 43373.0,
+          "MAE": 28609.0,
+          "R2": 0.6698,
+          "erreur_relative_mediane": 0.1222,
+          "part_a_moins_de_15pct": 0.5823,
+          "n": 2933
+        },
+        "random_forest": {
+          "RMSE": 36855.0,
+          "MAE": 24019.0,
+          "R2": 0.7616,
+          "erreur_relative_mediane": 0.098,
+          "part_a_moins_de_15pct": 0.6645,
+          "n": 2933
+        },
+        "gradient_boosting": {
+          "RMSE": 37432.0,
+          "MAE": 24505.0,
+          "R2": 0.7541,
+          "erreur_relative_mediane": 0.1022,
+          "part_a_moins_de_15pct": 0.6614,
+          "n": 2933
+        }
+      },
+      "test": {
+        "RMSE": 36035.0,
+        "MAE": 23805.0,
+        "R2": 0.7549,
+        "erreur_relative_mediane": 0.1,
+        "part_a_moins_de_15pct": 0.6695,
+        "n": 3667
+      },
+      "n_train": 14665,
+      "n_test": 3667,
+      "debut_test": "2024-04-19"
+    }
+  },
+  "promu": true,
+  "version_precedente": null,
+  "version": 1,
+  "duree_s": 53.6
+}
