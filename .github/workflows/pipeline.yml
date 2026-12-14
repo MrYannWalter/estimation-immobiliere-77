@@ -76,6 +76,7 @@ jobs:
           git add data/raw data/incoming models reports
           if git diff --cached --quiet; then echo "Rien à committer"; exit 0; fi
           git commit -m "pipeline: modèle v${{ steps.run.outputs.version }} (promu=${{ steps.run.outputs.promoted }})"
+          git pull --rebase origin main
           git push
 
       - name: Tag + release de l'artefact
@@ -102,7 +103,10 @@ jobs:
         run: |
           IMG=ghcr.io/${GITHUB_REPOSITORY,,}
           echo "IMG=$IMG" >> "$GITHUB_ENV"
-          docker build -t $IMG:v${{ needs.train.outputs.version }} -t $IMG:latest .
+          docker build \
+            --label org.opencontainers.image.source=https://github.com/${GITHUB_REPOSITORY} \
+            --label org.opencontainers.image.version=v${{ needs.train.outputs.version }} \
+            -t $IMG:v${{ needs.train.outputs.version }} -t $IMG:latest .
 
       - name: Smoke test du conteneur
         run: |
@@ -112,11 +116,23 @@ jobs:
           curl -fs -X POST localhost:8000/api/predict -H 'Content-Type: application/json' \
             -d '{"type_local":"Maison","code_commune":"77288","surface_reelle_bati":100,"surface_terrain":400}'
 
-      - name: Publier l'image (redéploiement)
+      - name: Publier l'image sur ghcr.io (redéploiement)
+        id: ghcr
+        continue-on-error: true
         run: |
           echo "${{ github.token }}" | docker login ghcr.io -u "${{ github.actor }}" --password-stdin
           docker push $IMG:v${{ needs.train.outputs.version }}
           docker push $IMG:latest
+
+      - name: Publier l'image comme artefact de la release (si ghcr.io indisponible)
+        if: steps.ghcr.outcome != 'success'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          F=app-image-v${{ needs.train.outputs.version }}.tar.gz
+          docker save $IMG:v${{ needs.train.outputs.version }} | gzip -1 > $F
+          gh release upload model-v${{ needs.train.outputs.version }} $F --clobber -R ${GITHUB_REPOSITORY}
+          echo "Image publiée dans la release : docker load < $F" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Redéployer l'hébergement cloud (optionnel, ex. Render)
         env:
