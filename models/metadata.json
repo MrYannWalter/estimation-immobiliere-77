@@ -6,95 +6,114 @@
   "fichiers": [
     "dvf_77_2022.csv.gz",
     "dvf_77_2023.csv.gz",
-    "dvf_77_2024.csv.gz"
+    "dvf_77_2024.csv.gz",
+    "dvf_77_2025.csv.gz"
   ],
   "periode": [
     "2022-01-03",
-    "2024-12-31"
+    "2025-12-31"
   ],
-  "ventes": 40814,
+  "ventes": 54394,
   "resultats": {
     "Maison": {
-      "modele_retenu": "random_forest",
+      "modele_retenu": "gradient_boosting",
       "validation": {
         "regression_lineaire": {
-          "RMSE": 223563.0,
-          "MAE": 64686.0,
-          "R2": -1.6977,
-          "erreur_relative_mediane": 0.1582,
-          "part_a_moins_de_15pct": 0.4807,
-          "n": 3597
+          "RMSE": 79318.0,
+          "MAE": 54089.0,
+          "R2": 0.5589,
+          "erreur_relative_mediane": 0.1492,
+          "part_a_moins_de_15pct": 0.5024,
+          "n": 5261
         },
         "random_forest": {
-          "RMSE": 87241.0,
-          "MAE": 54705.0,
-          "R2": 0.5892,
-          "erreur_relative_mediane": 0.1364,
-          "part_a_moins_de_15pct": 0.5396,
-          "n": 3597
+          "RMSE": 73021.0,
+          "MAE": 48966.0,
+          "R2": 0.6261,
+          "erreur_relative_mediane": 0.1327,
+          "part_a_moins_de_15pct": 0.5522,
+          "n": 5261
         },
         "gradient_boosting": {
-          "RMSE": 87221.0,
-          "MAE": 55288.0,
-          "R2": 0.5894,
-          "erreur_relative_mediane": 0.1367,
-          "part_a_moins_de_15pct": 0.531,
-          "n": 3597
+          "RMSE": 72264.0,
+          "MAE": 48944.0,
+          "R2": 0.6339,
+          "erreur_relative_mediane": 0.1328,
+          "part_a_moins_de_15pct": 0.5474,
+          "n": 5261
         }
       },
       "test": {
-        "RMSE": 83133.0,
-        "MAE": 52422.0,
-        "R2": 0.5989,
-        "erreur_relative_mediane": 0.1377,
-        "part_a_moins_de_15pct": 0.5357,
-        "n": 4497
+        "RMSE": 80769.0,
+        "MAE": 51736.0,
+        "R2": 0.6237,
+        "erreur_relative_mediane": 0.1278,
+        "part_a_moins_de_15pct": 0.5664,
+        "n": 3833
       },
-      "n_train": 17985,
-      "n_test": 4497,
-      "debut_test": "2024-05-07"
+      "n_train": 26303,
+      "n_test": 3833,
+      "debut_test": "2025-07-17",
+      "test_modele_production": {
+        "RMSE": 81837.0,
+        "MAE": 53426.0,
+        "R2": 0.6137,
+        "erreur_relative_mediane": 0.135,
+        "part_a_moins_de_15pct": 0.5421,
+        "n": 3833
+      },
+      "promotion_ok": true
     },
     "Appartement": {
       "modele_retenu": "random_forest",
       "validation": {
         "regression_lineaire": {
-          "RMSE": 43373.0,
-          "MAE": 28609.0,
-          "R2": 0.6698,
-          "erreur_relative_mediane": 0.1222,
-          "part_a_moins_de_15pct": 0.5823,
-          "n": 2933
+          "RMSE": 41578.0,
+          "MAE": 28276.0,
+          "R2": 0.6536,
+          "erreur_relative_mediane": 0.1256,
+          "part_a_moins_de_15pct": 0.5828,
+          "n": 4257
         },
         "random_forest": {
-          "RMSE": 36855.0,
-          "MAE": 24019.0,
-          "R2": 0.7616,
-          "erreur_relative_mediane": 0.098,
-          "part_a_moins_de_15pct": 0.6645,
-          "n": 2933
+          "RMSE": 34819.0,
+          "MAE": 23552.0,
+          "R2": 0.757,
+          "erreur_relative_mediane": 0.1008,
+          "part_a_moins_de_15pct": 0.6772,
+          "n": 4257
         },
         "gradient_boosting": {
-          "RMSE": 37432.0,
-          "MAE": 24505.0,
-          "R2": 0.7541,
-          "erreur_relative_mediane": 0.1022,
-          "part_a_moins_de_15pct": 0.6614,
-          "n": 2933
+          "RMSE": 35131.0,
+          "MAE": 23734.0,
+          "R2": 0.7527,
+          "erreur_relative_mediane": 0.1045,
+          "part_a_moins_de_15pct": 0.6683,
+          "n": 4257
         }
       },
       "test": {
-        "RMSE": 36035.0,
-        "MAE": 23805.0,
-        "R2": 0.7549,
-        "erreur_relative_mediane": 0.1,
-        "part_a_moins_de_15pct": 0.6695,
-        "n": 3667
+        "RMSE": 37361.0,
+        "MAE": 24025.0,
+        "R2": 0.7533,
+        "erreur_relative_mediane": 0.1002,
+        "part_a_moins_de_15pct": 0.6825,
+        "n": 2973
       },
-      "n_train": 14665,
-      "n_test": 3667,
-      "debut_test": "2024-04-19"
+      "n_train": 21285,
+      "n_test": 2973,
+      "debut_test": "2025-07-04",
+      "test_modele_production": {
+        "RMSE": 37872.0,
+        "MAE": 24405.0,
+        "R2": 0.7465,
+        "erreur_relative_mediane": 0.1042,
+        "part_a_moins_de_15pct": 0.6724,
+        "n": 2973
+      },
+      "promotion_ok": true
     }
   },
-  "version": 1,
-  "entraine_le": "2026-12-14T15:40:47+00:00"
+  "version": 2,
+  "entraine_le": "2026-12-14T15:44:34+00:00"
 }

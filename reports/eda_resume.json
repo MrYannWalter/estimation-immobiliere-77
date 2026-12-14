@@ -1,76 +1,77 @@
 {
   "nettoyage": {
-    "ventes_initiales": 41406,
-    "sans_coordonnees": 352,
-    "sans_surface_ou_prix": 9,
-    "prix_hors_bornes": 91,
-    "surface_hors_bornes": 5,
-    "prix_m2_hors_bornes": 135,
-    "ventes_finales": 40814,
+    "ventes_initiales": 55078,
+    "sans_coordonnees": 374,
+    "sans_surface_ou_prix": 17,
+    "prix_hors_bornes": 115,
+    "surface_hors_bornes": 6,
+    "prix_m2_hors_bornes": 172,
+    "ventes_finales": 54394,
     "fichiers": [
       "dvf_77_2022.csv.gz",
       "dvf_77_2023.csv.gz",
-      "dvf_77_2024.csv.gz"
+      "dvf_77_2024.csv.gz",
+      "dvf_77_2025.csv.gz"
     ]
   },
   "par_type": {
     "Appartement": {
-      "ventes": 18332,
+      "ventes": 24258,
       "prix_median": 170000.0,
       "surface_mediane": 55.0,
-      "prix_m2_median": 3358,
+      "prix_m2_median": 3333,
       "terrain_median": 0.0
     },
     "Maison": {
-      "ventes": 22482,
-      "prix_median": 285000.0,
+      "ventes": 30136,
+      "prix_median": 280252.5,
       "surface_mediane": 92.0,
-      "prix_m2_median": 3077,
-      "terrain_median": 435.0
+      "prix_m2_median": 3039,
+      "terrain_median": 438.0
     }
   },
   "communes_plus_cheres": {
     "Serris": {
-      "ventes": 325,
-      "prix_m2": 4818.0
+      "ventes": 426,
+      "prix_m2": 4808.0
     },
     "Fontainebleau": {
-      "ventes": 734,
-      "prix_m2": 4722.0
+      "ventes": 966,
+      "prix_m2": 4708.0
     },
     "Magny-le-Hongre": {
-      "ventes": 272,
-      "prix_m2": 4648.0
+      "ventes": 367,
+      "prix_m2": 4660.0
     },
     "Chessy": {
-      "ventes": 268,
-      "prix_m2": 4636.0
+      "ventes": 369,
+      "prix_m2": 4620.0
     },
     "Montévrain": {
-      "ventes": 626,
-      "prix_m2": 4601.0
+      "ventes": 839,
+      "prix_m2": 4583.0
     }
   },
   "communes_moins_cheres": {
-    "Souppes-sur-Loing": {
-      "ventes": 115,
-      "prix_m2": 1866.0
+    "Sourdun": {
+      "ventes": 57,
+      "prix_m2": 1744.0
     },
-    "Bray-sur-Seine": {
+    "Jouy-sur-Morin": {
       "ventes": 53,
-      "prix_m2": 1853.0
-    },
-    "Égreville": {
-      "ventes": 63,
-      "prix_m2": 1806.0
-    },
-    "La Ferté-Gaucher": {
-      "ventes": 144,
-      "prix_m2": 1804.0
+      "prix_m2": 1716.0
     },
     "Château-Landon": {
-      "ventes": 101,
-      "prix_m2": 1662.0
+      "ventes": 123,
+      "prix_m2": 1609.0
+    },
+    "Gouaix": {
+      "ventes": 60,
+      "prix_m2": 1451.0
+    },
+    "Beaumont-du-Gâtinais": {
+      "ventes": 56,
+      "prix_m2": 1305.0
     }
   }
 }
